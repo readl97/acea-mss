@@ -1,17 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_24">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>OXFORD ARMENIAN MANUSCRIPTS CATALOGUE ONLINE</title>
-            <funder>JISC-??-</funder>
-            <principal>Gillian Evison</principal>
+            <title>MS. Arm. d. 7</title>
+            <funder>[Agreed Bodleian funding statement still to be supplied]</funder>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>Sukias Baronian</persName>
+            </respStmt>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>F. C. Conybeare</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Cataloguer</resp>
+               <resp when="2026">Encoding</resp>
+               <persName>Lewis Read</persName>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Bodleian Library</publisher>
-            <date calendar="#Gregorian">[Date when first made available]</date>
+            <date calendar="#Gregorian">[Date of first online publication to be confirmed]</date>
             <pubPlace>
                <address>
                   <addrLine>Department of Special Collections</addrLine>
@@ -27,7 +39,6 @@
                   </addrLine>
                </address>
             </pubPlace>
-            <idno>OCIMCO</idno>
             <idno type="msID">MS_Arm_d_7</idno>
             <idno type="catalogue">Armenian</idno>
          </publicationStmt>
@@ -40,140 +51,142 @@
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
                   <collection type="main">MSS. Arm. d.</collection>
-                  <idno type="shelfmark">MS. Arm. d. 7</idno><idno type="ieArk">ark:29072/x0jd472w58w6</idno><idno type="crArk">ark:29072/x0j9602075kp</idno>
+                  <idno type="shelfmark">MS. Arm. d. 7</idno>
+                  <idno type="ieArk">ark:29072/x0jd472w58w6</idno>
+                  <idno type="crArk">ark:29072/x0j9602075kp</idno>
                </msIdentifier>
+
                <msContents>
-                  <summary>Gospels, A.D. 1657.</summary>
-                  <textLang mainLang="hy">Armenian</textLang>
-                  <msItem><listBibl><bibl><ref target="https://archive.org/details/catalogueofarmen00bodl/page/n17/mode/2up?view=theater">Baronian and Conybeare, Catalogue of the Armenian manuscripts in the
-                     Bodleian Library, no. 14, pp. 14-15.</ref></bibl></listBibl></msItem>
+                  <summary>Armenian Four Gospels, copied by <persName key="person_201">Sargis</persName> at <placeName key="place_5">Barkis</placeName> in <placeName key="place_6">Gegham</placeName> in 1657 for <persName key="person_202">Mkhithar</persName>. Full-page evangelist portraits face the four Gospel openings. The text has Pentecostal divisions and Eusebian concordances. The pericope adulterae stands at the end of John. <persName key="person_201">Sargis</persName>’s colophon follows on ff. 265v–268r. A second colophon on ff. 268[a]v–269r records the restoration and rebinding of the book in 1716.</summary>
+                  <msItem xml:id="MS_Arm_d_7-item1">
+                     <locus from="4v" to="265vA">ff. 4v–265vA</locus>
+                     <title xml:lang="en">Four Gospels</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">The Pentecostal divisions are marked by decorated initials, rubrication and ornaments in the outer margins. Eusebian concordances appear beneath the text columns, with Armenian numerals under abbreviated Gospel headings.</note>
+                     <msItem xml:id="MS_Arm_d_7-item1-1">
+                        <locus from="5r">f. 5r</locus>
+                        <title xml:lang="en" key="work_847">Gospel of Matthew</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_d_7-item1-2">
+                        <locus from="90r">f. 90r</locus>
+                        <title xml:lang="en" key="work_846">Gospel of Mark</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_d_7-item1-3">
+                        <locus from="135r">f. 135r</locus>
+                        <title xml:lang="en" key="work_845">Gospel of Luke</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_d_7-item1-4">
+                        <locus from="210r">f. 210r</locus>
+                        <title xml:lang="en" key="work_844">Gospel of John</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">The pericope adulterae stands at the end of John (<locus from="265rA" to="265vA">ff. 265rA–265vA</locus>). It opens with a decorated initial and rubricated words.</note>
+                     </msItem>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_d_7-item2">
+                     <locus from="265v" to="268r">ff. 265v–268r</locus>
+                     <title xml:lang="en">Scribal colophon</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <colophon xml:lang="hy">Փառք քեզ անսահման յանուն եւ անզուգական յանձնաւորութ(եան)ն, հայր եւ որդի եւ հոգի ս(ուր)բ, յամ(ենայն) արարածոց եւ ի բնաւիցս եղականացս։ Ամէն։ Որք ա(ստուա)ծային սիրոյն փափագին եւ հետեւին միշտ [յ]արազուարճ բերկրանաւք, խորհին յօրէնս տ(եառ)ն ի տուէ եւ ի գիշերի։ Ըստ նմին օրինակի, իսկ ի չորից աւետարանչացն խորհուրդ բազ(ու)մ օրինակ իմն ցուցմամբ տեսանի։ Զի ոմանք ասեն, թէ չորից աւետարանչացն են չորք անկիւնք արարածոց՝ արեւելք, արեւմուտք, հիւսիս, հարաւ։ Պարտ էր համասփիւռ քարոզել զաւետարանն։ Իսկ ոմանց հաճոյ թուեցաւ ըստ չորիցն մշտահոս գետոցն, յադենական աղբերէն յառաջ խաղացեալ առ տիեզերաց ոռոգմամբ՝ Փիսաւն, Գեհոն, Տգրիս, Եփրատէս։ Եւ սոցա գոլով նըմանապէս թուով, ուռճացեալք ի կենդանական աղբիւրէն, ոռոգագանել զպասքեալ միտս մարդկան։ Նոյն օրինակ ըստ տեսութ(եա)ն Եզեկիէլի քառակերպեան յաթոռոյ՝ մարդ, առիւծ, եզն, արծիւ։ Զանմարմնոցն Տ(է)ր տեսանելով բազմեալ ի փառացն յաթոռ՝ իմանալի ցուցմամբ զխնամս բոլոր բընութ(եա)նս զակնարկումն, որ ա(ստուա)ծապէս եւ տիրաբար բերմամբ նշանակէ զլինելն առ հողածինս հոգեղինացն անմահից, զմահկանացուս առնել հաղորդս։ Եւ ի գերակատար հանեալ ի փառս։ Վասն որոյ զի փառաց թագաւորն Ք(րիստո)ս, փառակիցն Հօր եւ Հոգւոյն սրբոյ, զմերս առեալ բնութի(ւն)ն ինքեան միացոյց յա(ստուա)ծութե(ա)ն, ուսուցանելով մի որդի դաւանել, որ յԱ(ստուծո)յ Հօրէ եւ որ ի Մարիամայ ս(ուր)բ կուսէն, անճառ միութ(եամ)բ, զոր աւետարանականն ուսուցանեն բանք մինչ ի կատարած հաւանութ(եամ)բ եւ հաստատ կարգօք ի նոյն, յարելով առաքելաւանդն քարոզութե(ա)ն, որ զա(ստուա)ծախօսն վարդապետութե(ան) դրոշմեալ զսակաւս ի բազմացն՝ առ ի հաւատալ, թէ Յ(իսու)ս Ք(րիստո)ս է որդի Ա(ստուծո)յ, ըստ վեհին Յովհաննու, հաւատալ եւ զկեանսն յաւիտենականս ընդունել անուն նորա։ Եւ արդ ես, յետինս ի գրչաց եւ անարժանս ի կարգաւորաց, սուտ անուն ք(ա)հ(անա)յ […] <persName key="person_201">զՍարգիս</persName>, հրաման առեալ ի պատուիրադիր առաքելական բանէն, որ ասէ՝ որ կոչումն կոչեցար, ի նմին կացջիր։ Եւ արդ իմ ոչ բերելով զայսպիսի վստահութի(ւ)ն, այլ ունայն ամ(ենայն) բարեաց եւ թափուր։ Այլ յուսամ ի մարդասիրութի(ւ)ն Ա(ստուծո)յ, զի իմ բազում մեղացն թողութի(ւ)ն արասցէ։ Արդ գրեցաւ ի ս(ուր)բ աւետարանս ի երկրիս <placeName key="place_6">Գեղեմայ</placeName>, ի գե⟨օ⟩ղս, որ կոչի <placeName key="place_5">Բարկիս</placeName>։ Եւ ես <persName key="person_201">Սարգիս գրիչս</persName> եմ ի յերկրէն <placeName key="place_8">Ղափանայ</placeName>, ի գեղջէն <placeName key="place_7">Գորիսոյ</placeName>, որ ազդմանէ չարին փախեալ եկաք բնակեցաք ի գեօղս <placeName key="place_5">Բարկիս</placeName>։ Եւ աստ գրեցաք զս(ուր)բ աւետարանս ի թւիս Հայոց՝ ՌՃԶ էր, ի հայր(ա)պ(ե)տութե(ան) ս(ուր)բ <placeName key="place_10">Էջմիածնայ</placeName>՝ <persName key="person_207">Յակոբ կ(ա)թ(ո)ղ(ի)կոսի</persName>, եւ ի առաջնորդութե(ան) <orgName key="org_4">ս(ուր)բ ուխտիս Մաքենոց</orgName>՝ <persName key="person_208">Գրիգոր վ(ա)րդ(ա)պ(ե)տի</persName>, ի թագաւորութ(եա)ն տաճկաց՝ <persName key="person_209">փոքր Շահ Ապասին</persName>, եւ ի ղանութի(ւն) <placeName key="place_9">Երեվանայ</placeName>՝ <persName key="person_210">Ղազախ խանի</persName>, որդի Նաջափղուլուն, եւ ի մէլիքութի(ւն) երկրիս <placeName key="place_6">Գեղեմայ</placeName>՝ Մէլիք Բէկին։ Եւ յիշեցէք զտառապեալ <persName key="person_201">Սարգիս գրիչս</persName> եւ զծնօղսն իմ՝ զՊետրոս ք(ա)հ(ան)այն եւ զԳուլէն, նաեւ զեղբայրն իմ՝ զՅակոբ ք(ա)հ(ան)այն, եւ է ուսուցիչն իմ, որ հանգեաւ ի Ք(րիստո)ս եւ սուգ անմխիթար եթող ինձ մեղաւորիս։ Աղաչեմք զձեզ, եղ[բա]րք, թողութի(ւ)ն արէք սղալանաց եւ խոշորութ(եա)ն սորա։ Ուստի ⟨եւ⟩ տեսեալ զսորա անճառ փրկագործութ(եա)ն խորհուրդ, հաւատարիմ եւ բարեպաշտ եւ հեզահոգի <persName key="person_202">Մխիթարն</persName>, որ ետ գրել զս(ուր)բ աւետարանս ի հալալ ընչից իւրոց՝ զհայրն իւրն Խեչում եւ զմայրն իւր՝ զԽաթունճանն, եւ զկենակեցն իւր՝ զսրբասէր եւ ք(ա)հ(անա)յասէր բարեմիտ <persName key="person_203">Մահբիբն</persName>, եւ զամ(ենայն) արեան մերձաւորան։ Ամէն։ Քանզի որք ի մեծութ(եա)ն ընչից ըղձան, ոչ ինչ աշխատութ(իւ)ն զմտաւ ածեն այլմէ անցանել գաւառս հեռագնացս ուղեւորութ(եան), որպ(էս) զի շահն աճեցուցանել։ Յիշելով զասացեալս ի մ(ա)րգ(ա)րէին, թէ երանի որ ունեցի զաւակ Սիոնի եւ յիշատակ ն(ո)ր(ա) յԵրուսաղէմ։ Եւ քանզի գիտելի եւ զի ոչ ունէին սոքա որդի մարմնաւոր յայսմ ա(շխարհ)ի, եւ ի միտի եդեալ՝ գրել ետուն զս(ուր)բ աւետարանս, որ եղիցի որդի հոգեւոր, եւ ոչ կորընչին անուանք սոցա ի յայսմ աշխարհէս, եւ ի հանդերձեալն բարէխաւս լինի առ տ(է)ր վ(աս)ն հոգոց սոցա եւ փրկեսցէ ի յաւիտենական տանջանացն։ Ամէն։ Այլեւ յիշեցէք <persName key="person_202">զՄխիթարն</persName> եւ խնդրեցէք Ա(ստուծո)յ, որ մխիթարուի ի հոգւոյն սրբոյ, եւ ա(ստուա)ծ ողորմի ասացէք <persName key="person_202">Մխիթարին</persName> եւ իւր կողակցին՝ <persName key="person_203">Մահբիբին</persName>, եւ ծնօղացն՝ Խեչումին եւ Խաթունճանին, եւ եղբարցն՝ Պատէրին, Սարգիսին, Մարտիրոսին, եւ քուերցն՝ Մարիանին, Խաթունին եւ Ջհաւորին, եւ որդոցն՝ Խաչատուրին, Մարտիրոսին եւ Գիրակոսին, եւ դստերն Եթարին ⟨Խաթունին⟩, որ հանգուցեալ են առ Ք(րիստո)ս եւ սուգ անմխիթար թողին ծնօղաց իւրոց, եւ կենդանի դաստերացն՝ Փարուն եւ Սուլթանին եւ Հերիքնազին ⟨Յէթարին⟩, եւ թոռանցն՝ Յոհանին, Սարգիսին եւ Խլին եւ Մարինոսին, եւ փեսայիցն՝ Մինաս վ(ա)րդ(ապե)տին, Յակոբին եւ տ(է)ր Պալասանին։ Դարձեալ յիշեցէք <persName key="person_202">զՄխիթարն</persName> եւ զպապն իւր՝ Աղբերշահն, եւ զտատն՝ Երեսխին, եւ զհօրեղբայրքն իւր՝ Մարգարէին, Սարգէսին, տ(է)ր Վարդանն։ Այլեւ յիշեցէք <persName key="person_203">զՄահբիբն</persName>, որ շատ աշխատանք ունի ի վ(ե)ր(այ) մեր հոգեւոր եւ մարմնաւոր։ Ա(ստուա)ծ վարցս հարիւրապատիկ տացէ յայսմ յ(աշխարհ)ի եւ ի հանդերձելումն ընդ սրբոցն դասեսցէ։ Ամէն։ Եւ զծնօղն <persName key="person_203">Մահբիբին</persName>՝ հօրն Ուլուխանին, ⟨մօրն⟩ Թամամին, եւ եղբարցն՝ Միրզախանին, Վարդանին, եւ եղբօրորդոցն՝ Մելքումին, Վարդանին, Խաչատուրին, եւ միւս եղբարցն՝ Դաւութին, Յովանէսին, եւ մօր քըւերցն՝ Լէլիփարին, Խանումին, եւ պապին՝ Մարտիրոսին, եւ տատին՝ Մարիանին։ Ամէն։ Դ(ա)րձ(եա)լ յիշեցէք զՓարին եւ հանգուցեալ որդիքն իւր՝ Կիրակոսին եւ Մկրտչին, եւ դստերացն՝ Սաղվարին եւ միւս փոքրիկին։ Ամէն։ Այլեւ յիշեցէք <persName key="person_202">զՄխիթարն</persName> եւ զեղբայրն իւր՝ զտ(է)ր Խաչատուրն, եւ ա(ստուա)ծ ողորմի ասացէք հին եւ նոր ննջեցելոցն։ Ամէն։ Դարձեալ յիշեցէք <persName key="person_202">զՄխիթարն</persName> եւ ա(ստուա)ծ ողորմի ասացէք սմա, որ արար կտակ։ Եթէ ոք ի դստերաց կամ ի թոռանց կամ ազգականաց բերան բերցէ առ ի վաճելոյ զս(ուր)բ աւետարանս, ԳՃԺԸ հ(ա)րցն եւ ԻԴ մ(ա)րգ(ա)րէիցն եւ ԲԺան առաքելոցն անիծաց լիցի։ Եթէ ոք լրբուի եւ հակառակի, Ք(րիստոս)ի խաչահանողացն եղիցի։ Այլեւ յիշեցէք <persName key="person_202">զՄխիթարն</persName> եւ զքոյրն իւր՝ Հուռումն։ Ամէն։</colophon>
+                     <note type="contents-detail">
+                        <locus from="265vA" to="266vA">ff. 265vA–266vA</locus>. The colophon begins immediately after the pericope adulterae, with a large bird-shaped Փ and a partly rubricated Trinitarian doxology. An exhortation to meditate on the Lord’s law day and night (Ps. 1:2) leads into an exposition of the four evangelists. The four quarters of the world signify the universal preaching of the Gospel. The four rivers of Eden provide an analogy for the evangelists watering thirsty minds from a life-giving source. The third comparison is with the man, lion, ox and eagle of Ezekiel’s throne vision. The exposition then turns to Christ’s assumption of human nature and its union with his divinity, confessing one Son from God the Father and the Virgin Mary.</note>
+                     <note type="contents-detail">
+                        <locus from="266vA" to="267rA">ff. 266vA–267rA</locus>. <persName key="person_201">Sargis</persName> describes himself as the least of scribes and unworthy among the clergy. He cites the apostolic injunction to remain in one’s calling (1 Cor. 7:20) and asks forgiveness for his sins. The copying statement begins on f. 266vB. <persName key="person_201">Sargis</persName> says that he and others fled his native <placeName key="place_7">Goris</placeName> in <placeName key="place_8">Ghaphan</placeName> and settled at <placeName key="place_5">Barkis</placeName> in <placeName key="place_6">Gegham</placeName>, where the Gospel book was copied in ՌՃԶ, Armenian year 1106 (1657 CE). He dates the work under <persName key="person_207">Yakob IV</persName>, Catholicos of <placeName key="place_10">Ejmiatsin</placeName>, and <persName key="person_208">Grigor Vardapet</persName>, superior of <orgName key="org_4">Mak‘enots</orgName>, and names <persName key="person_209">Shah Abbas II the Younger</persName>, <persName key="person_210">Ghazakh Khan</persName> of <placeName key="place_9">Erivan</placeName>, son of Najaphghulu, and Melik Bek of <placeName key="place_6">Gegham</placeName>. He asks readers to remember his parents, the priest Petros and Gulen, and his late brother, the priest Yakob, who had taught him. He then asks pardon for errors in the copy.</note>
+                     <note type="contents-detail">
+                        <locus from="267rA" to="267vA">ff. 267rA–267vA</locus>. <persName key="person_202">Mkhithar</persName> commissions the manuscript from his own lawful (halal) means and names his father Khetchum, his mother Khathunjan, his wife <persName key="person_203">Mahbib</persName> and his blood relatives. The colophon compares the pursuit of spiritual gain to the efforts of those who travel far to increase their wealth and invokes a prophetic saying about offspring in Zion and remembrance in Jerusalem. Since <persName key="person_202">Mkhithar</persName> and <persName key="person_203">Mahbib</persName> had no surviving son, they intended the Gospel book to be their spiritual son, to preserve their names in this world and intercede for them in the next.</note>
+                     <note type="contents-detail">
+                        <locus from="267vA" to="268rA">ff. 267vA–268rA</locus>. The commemorations distinguish deceased and living children. They name the deceased sons Khachatur, Martiros and Girakos and the daughter Etar, followed by the living daughters Pharun, Sultan and Heriknaz. Further entries name grandchildren, sons-in-law, <persName key="person_202">Mkhithar</persName>’s grandparents and paternal uncles, and members of <persName key="person_203">Mahbib</persName>’s family. On f. 267vB, the colophon commends <persName key="person_203">Mahbib</persName>’s spiritual and material labours and asks God to reward her a hundredfold.</note>
+                     <note type="contents-detail">
+                        <locus from="268rB">f. 268rB</locus>. <persName key="person_202">Mkhithar</persName>’s testament invokes the curse of the 318 Fathers, the 24 Prophets and the twelve Apostles against any relative who proposes selling the Gospel book. It assigns anyone who defies the prohibition a place among Christ’s crucifiers.</note>
+                     <note type="contents-detail">Baronian and Conybeare (1918, col. 15) identify the opening exposition on the four evangelists as identical to that of the colophon in MS. Arm. e. 4 (catalogue no. 7).</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_d_7-item3">
+                     <locus from="268[a]v" to="269r">ff. 268[a]v–269r</locus>
+                     <title xml:lang="en">Restoration and rebinding colophon</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <colophon xml:lang="hy">Յիշատակ է՝ զս(ուր)բ աւետարանս հեզահոգի եւ բարէ միտ <persName key="person_204">Աբրհամին</persName> եւ կողակցին Խ⟨աղ⟩անին, եւ որդոցն Արութիւնին, Ոսկանին, Խաչադորին, տեստերացն Մահբոբին, Մարիամին, որ էն հանգուցեալ առ Ք(րիստո)ս։ Ընդ որս ողորմի ասեմք։ Ամէն։ Եւ դ(ա)րձ(եա)լ յիշեցէք Ոհանն եւ Արութին, եւ եղբօր որդի Թաթէոսն, կողակցին Ազազին, Մխիթարն, մօրն Սօլթանին, քոորն Ազազին, Խանումին։ Սորք ողորմիս ասէք։ Ամէն։ Դ(ա)րձ(եա)լ յիշեցէք Ոհանն, որդոցն Մարտիրոսն, Խաչորն, Վարդանն, եւ առ Ք(րիստո)ս են հանգուցեալ, որք ողորմիս ասէք։ Ամէն։ Արդ յիշեցէք <persName key="person_204">զԱբրհամն</persName>։ Եւ էր յոյժ երկիւղած ա(ստուծո)յ, ս(ուր)բասէր, հիւրընկալ եւ կարգաւորաց պաշտօնարար։ Յետ ժամանակացն եղծեալ էր զս(ուր)բ աւետարանս։ Զբարէ միտ <persName key="person_204">Աբրհամն</persName> լուեալ աւետարանէն իւր հրամանացն Ք(րիստո)ս՝ գանձեցէք զգանձս յերկինս, ուր ոչ ուտիչք եւ գող մերձենանն, եւ ետ հալալ ինչ իւրոց ի ձեռս <placeName key="place_9">Երեւանցի</placeName> <persName key="person_205">Վարդան իրիցու</persName>՝ զսա կազմել եւ վերըստին նորոքել եւ յիշա(տա)կ թողել իւրեան եւ իւր ծնօղացն։ Դ(ա)րձ(եա)լ յիշեցէք <persName key="person_204">Աբրհամն</persName> եւ զծնօղն եւ զհանդերձ ննջեցեալան։ Յիշէք եւ լի բերան ողորմիս ասացէք։ Ամէն։ Դարձեալ, ով հանդիբօղք, յիշէք եւ <persName key="person_204">զՀաբրհամն</persName>։ Ա(ստուա)ծ ողորմիս ասէք իւր հանդերձ նջեցեալսն եւ զՊապախանի որդի <persName key="person_206">Գ(ա)սպ(ա)ր</persName>, գիրիչս, եւ հանդերձ ծնօղացս մեր։ Ք(րիստո)ս զձեզ յիշի։ Գր(ե)ց(ա)ւ թւին Հայոց ՌՃԿԵ, օգոստոսի ԺԵ։ Ամէն հոգոցն ասէք Հայր մեր։</colophon>
+                     <note type="contents-detail">The colophon opens with a memorial for <persName key="person_204">Abraham</persName> and his wife Khaghan, their sons Arutiun, Voskan and Khachador, and their daughters Mahbob and Mariam. The list is followed by a prayer for those who have fallen asleep in Christ. Further requests name Ohan and Arutin, T‘at‘eos and Azazin, and Mkhithar, Sultan and Khanum. A further commemoration names Ohan and his sons Martiros, Khachor and Vardan. <persName key="person_204">Abraham</persName> is described as God-fearing, hospitable and devoted to serving the clergy. The Gospel book had deteriorated over time. Invoking Christ’s injunction to store up treasure in heaven, <persName key="person_204">Abraham</persName> gives from his own lawful means to the priest <persName key="person_205">Vardan</persName> of <placeName key="place_9">Erivan</placeName> to bind and restore the book. This passage specifies that the work was to leave a memorial for <persName key="person_204">Abraham</persName> and his parents. The final lines ask those who come across the book to remember <persName key="person_204">Abraham</persName> and the departed. The writer names himself as <persName key="person_206">Gaspar</persName>, son of Papakhan (<persName key="person_206">Գ(ա)սպ(ա)ր</persName>, Պապախանի որդի), and includes his parents in the request for remembrance. He dates the note to 15 August 1716 (Armenian year ՌՃԿԵ, 1165).</note>
+                     <note type="contents-detail">Baronian and Conybeare (1918, col. 15) give the locus as ff. 268v–269r and the writer’s name as <persName key="person_206">Garpar</persName>, son of Babakhan.</note>
+                  </msItem>
                </msContents>
+
                <physDesc>
                   <objectDesc form="codex">
-                     <supportDesc material="paper">
-                        <extent>
-                           <dimensions type="leaf" unit="in">
-                              <height>9.75"</height>
-                              <width>7.5"</width>
+                     <supportDesc material="chart">
+                        <support>Oriental glazed paper. Each leaf was formed from two layers of paper fastened together (Baronian and Conybeare, 1918, col. 14).</support>
+                        <extent>271 folios. <dimensions type="leaf" unit="in">
+                              <height>9.75</height>
+                              <width>7.5</width>
                            </dimensions>
+                           <note type="measurement-source">Baronian and Conybeare (1918, col. 14) give the leaf dimensions as 9¾ × 7½ inches and the written area as 6½ × 4¾ inches.</note>
                         </extent>
+                        <foliation>Pencil foliation in the upper outer corners of rectos. Where the two layers have separated, they are counted as individual leaves in the foliation (Baronian and Conybeare, 1918, col. 14). The Gospel text continues across the facing blanks at ff. 7v–8r and 9v–10r.</foliation>
+                        <condition>The layers of paper have separated in many places, exposing blank inner faces, some with faint ink offset. Brown tidelines are visible along many lower margins. There are occasional tears and losses at the edges and corners, particularly on f. 6v. Local abrasion obscures part of the main colophon on f. 266v.</condition>
                      </supportDesc>
                      <layoutDesc>
-                        <layout columns="2">
-                           <dimensions type="line-height" unit="mm"/>
+                        <layout columns="2" writtenLines="22">Two columns, usually of 22 lines each. <dimensions type="written" unit="in">
+                              <height>6.5</height>
+                              <width>4.75</width>
+                           </dimensions>
                         </layout>
                      </layoutDesc>
                   </objectDesc>
                   <handDesc>
-                     <handNote scope="major" script="bolorgir">Written in <ref target="https://armenian.bodleian.ox.ac.uk/about#bolorgir">Bolorgir</ref> script</handNote>
+                     <handNote scope="major" script="bolorgir">The Gospel text and the colophon on ff. 265v–268r are written in seventeenth-century bolorgir. The colophon names the scribe as <persName key="person_201">Sargis</persName>, son of the priest Petros.</handNote>
+                     <handNote scope="minor"><persName key="person_206">Gaspar</persName>, son of Papakhan, wrote the restoration colophon on ff. 268[a]v–269r in a distinct, more cursive hand.</handNote>
                   </handDesc>
+                  <decoDesc>
+                     <decoNote>Full-page evangelist portraits face the illuminated openings of Matthew (ff. 4v–5r), Mark (ff. 89v–90r), Luke (ff. 134v–135r) and John (ff. 209v–210r). Matthew, Mark and Luke are seated with books. John stands beside a seated scribe, with the hand of God above. Each opening has a polychrome headpiece with foliate interlace, decorated display lettering and a tall ornament in the outer margin.</decoNote>
+                     <decoNote>The pericope adulterae opens on f. 265rA with a decorated initial and rubricated words. <persName key="person_201">Sargis</persName>’s colophon begins on f. 265vA with a large bird-shaped Փ and a partly rubricated Trinitarian doxology.</decoNote>
+                  </decoDesc>
+                  <additions>
+                     <p>Circular Bodleian Library stamps are visible on ff. 5r and 7r.</p>
+                  </additions>
+                  <bindingDesc>
+                     <p>Dark brown leather over boards. A blind-tooled cross formed from repeated lozenge stamps lies within a tooled border on the upper board. Three studs are visible near its fore-edge. A fore-edge flap and three thongs run from the lower board to the studs.</p>
+                  </bindingDesc>
                </physDesc>
+
                <history>
-                  <origin>
-                     <origDate calendar="#Gregorian" when="1657">1657</origDate>
-                     (<origDate calendar="#Armenian" when="1657">1106</origDate> in the Armenian calendar)
-                  </origin>
-                  <acquisition>This MS. was bought from Mr. J. Bayan, jun., on Sept. 13, 1884.</acquisition>
+                  <origin>Copied at <origPlace><placeName key="place_5">Barkis</placeName>, in the province of <placeName key="place_6">Gegham</placeName>, eastern Armenia</origPlace>, in <origDate calendar="#Gregorian" when="1657">1657</origDate> (Armenian year ՌՃԶ, 1106) by <persName key="person_201">Sargis</persName>, son of the priest Petros, for <persName key="person_202">Mkhithar</persName>, son of Khetchum and Khathunjan. <persName key="person_201">Sargis</persName> records that he and others fled his native <placeName key="place_7">Goris</placeName> in <placeName key="place_8">Ghaphan</placeName> and settled at <placeName key="place_5">Barkis</placeName>.</origin>
+                  <provenance><persName key="person_202">Mkhithar</persName> commissioned the Gospel book as a family memorial. Having no surviving son, <persName key="person_202">Mkhithar</persName> and his wife <persName key="person_203">Mahbib</persName> intended the book to be their spiritual son (ff. 266v–267v). On f. 268rB <persName key="person_202">Mkhithar</persName> forbids his descendants and other relatives to sell it.</provenance>
+                  <provenance when="1716-08-15">A colophon dated 15 August 1716 (Armenian year ՌՃԿԵ, 1165) records that the book had deteriorated. <persName key="person_204">Abraham</persName> paid the priest <persName key="person_205">Vardan</persName> of <placeName key="place_9">Erivan</placeName> to restore and rebind it as a memorial for himself and his parents. The note opens with a commemoration of <persName key="person_204">Abraham</persName>, his wife Khaghan and their children. <persName key="person_206">Gaspar</persName>, son of Papakhan, wrote the colophon (ff. 268[a]v–269r).</provenance>
+                  <acquisition when="1884-09-13">The Bodleian Library purchased the manuscript from J. Bayan, junior, on 13 September 1884 (Baronian and Conybeare, 1918, col. 15).</acquisition>
                </history>
+
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>Manuscript description based on: Baronian, Sukias, Rev.; Conybeare, F. C. (Frederick Cornwallis); Catalogue of the Armenian manuscripts in the Bodleian Library; Oxford, at the Clarendon Press 1918</source>
+                        <source>Description revised by Lewis Read. The earlier description is Baronian and Conybeare (1918), Catalogue of the Armenian Manuscripts in the Bodleian Library, no. 14, cols. 14–15.</source>
                      </recordHist>
                      <availability status="restricted">
-                        <p>Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact <ref target="http://www.bodleian.ox.ac.uk/services/admissions/">Bodleian Admissions</ref>). </p>
+                        <p>
+                           In order to protect and preserve this artefact, access to it is restricted, and readers are asked to work from reproductions and published descriptions as far as possible. If you require access to the original, please submit your request through the Bodleian Archives and Manuscript Request service. When your request is received, you will be asked to provide further information outlining the subject of your research, the importance of this item to that research, and the resources you have already consulted. Your application will then be considered by our curatorial staff. Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact Bodleian Admissions).
+                        </p>
                      </availability>
                   </adminInfo>
-               <surrogates><bibl type="digital-facsimile" subtype="partial"><ref target="https://digital.bodleian.ox.ac.uk/objects/c18b8490-163d-4581-8543-a917fb4317a8/"><title>Digital Bodleian</title></ref> <note>(2 selected images only)</note></bibl></surrogates></additional>
+                  <!--Add a <surrogates> entry when the verified Digital Bodleian facsimile URL is available.-->
+               </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
-      <encodingDesc>
-         <classDecl>
-            <taxonomy xml:id="LCSH">
-               <bibl>
-                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
-               </bibl>
-            </taxonomy>
-            <taxonomy xml:id="local_class">
-               <category xml:id="commentary">
-                  <catDesc>Commentary</catDesc>
-               </category>
-               <category xml:id="supercommentary">
-                  <catDesc>Supercommentary</catDesc>
-               </category>
-               <category xml:id="indices">
-                  <catDesc>Indices</catDesc>
-               </category>
-               <category xml:id="translation">
-                  <catDesc>Translation</catDesc>
-               </category>
-               <category xml:id="multipleWorks">
-                  <catDesc>multipleWorks</catDesc>
-               </category>
-               <category xml:id="abridgement">
-                  <catDesc>Abridgement</catDesc>
-               </category>
-               <category xml:id="supplement">
-                  <catDesc>Supplement</catDesc>
-               </category>
-               <category xml:id="papers">
-                  <catDesc>Papers</catDesc>
-               </category>
-               <category xml:id="documents">
-                  <catDesc>Documents</catDesc>
-               </category>
-               <category xml:id="extract">
-                  <catDesc>Extract</catDesc>
-               </category>
-               <category xml:id="gloss">
-                  <catDesc>Gloss</catDesc>
-               </category>
-               <category xml:id="selection">
-                  <catDesc>Selection</catDesc>
-               </category>
-               <category xml:id="diagrams">
-                  <catDesc>Diagrams</catDesc>
-               </category>
-               <category xml:id="notes">
-                  <catDesc>Notes</catDesc>
-               </category>
-               <category xml:id="letters">
-                  <catDesc>Letters</catDesc>
-               </category>
-               <category xml:id="versification">
-                  <catDesc>Versification</catDesc>
-               </category>
-            </taxonomy>
-         </classDecl>
-      </encodingDesc>
-      <profileDesc>
-         <textClass>
-            <keywords scheme="#LCSH">
-               <list>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/sh85098523#concept" key="subject_sh85098523">Passion narratives (Gospels)</term>
-                  </item>
-               </list>
-            </keywords>
-         </textClass>
-      </profileDesc>
       <revisionDesc>
-         <change when="2017-07-26">
-            <persName>James Cummings</persName> Up-converted the markup using <ref target="https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl">https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl</ref>
-         </change>
-         <change when="2012-01-23">
-            <persName>Robin Meyer</persName>
-         </change>
+         <change when="2026-12-04">
+            <persName>Lewis Read</persName> Record complete</change>
       </revisionDesc>
    </teiHeader>
-   <facsimile>
-      <graphic url="cat_pdf/p13.pdf"/>
-      <graphic url="cat_pdf/p15.pdf"/>
-   </facsimile>
    <text>
       <body>
-         <p><!--Body paragraph provided for validation and future transcription--></p>
+         <p>
+            <!--Body paragraph provided for validation and future transcription-->
+         </p>
       </body>
    </text>
 </TEI>
