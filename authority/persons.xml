@@ -1513,6 +1513,91 @@
    <note>Named in the binding notice on f. 290v of MS. Arm. d. 2. The notice records Armenian year 1123 (1674 CE).</note>
    <!-- ../collections/armenian/MS_Arm_d_2.xml#MS_Arm_d_2%2Ditem6 -->
 </person>
+
+<person xml:id="person_201">
+   <persName type="display">Sargis, scribe of MS. Arm. d. 7</persName>
+   <persName type="variant" xml:lang="hy">Սարգիս գրիչս</persName>
+   <note>Son of the priest Petros. He fled Goris in Ghaphan and copied the Gospels at Barkis in Gegham in Armenian year 1106 (1657).</note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</person>
+
+<person xml:id="person_202">
+   <persName type="display">Mkhithar, patron of MS. Arm. d. 7</persName>
+   <persName type="variant" xml:lang="hy">Մխիթարն</persName>
+   <note>Commissioned the Gospels from his own means in 1657. He and his wife Mahbib intended the book to be their spiritual son. His testament forbids its sale.</note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</person>
+
+<person xml:id="person_203">
+   <persName type="display">Mahbib, wife of Mkhithar</persName>
+   <persName type="variant" xml:lang="hy">Մահբիբն</persName>
+   <note>She and Mkhithar intended MS. Arm. d. 7 to be their spiritual son. The colophon praises her spiritual and material labours on f. 267vB.</note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</person>
+
+<person xml:id="person_204">
+   <persName type="display">Abraham, patron of the restoration of MS. Arm. d. 7</persName>
+   <persName type="variant" xml:lang="hy">Աբրհամին</persName>
+   <note>Paid the priest Vardan of Erivan to restore and rebind the Gospel book, as recorded in the colophon dated 15 August 1716.</note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem3 -->
+</person>
+
+<person xml:id="person_205">
+   <persName type="display">Vardan of Erivan, priest and binder of MS. Arm. d. 7</persName>
+   <persName type="variant" xml:lang="hy">Երեւանցի Վարդան իրիցու</persName>
+   <note>Restored and rebound the book at Abraham’s request, as recorded in the colophon dated 15 August 1716.</note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem3 -->
+</person>
+
+<person xml:id="person_206">
+   <persName type="display">Gaspar, son of Papakhan</persName>
+   <persName type="variant">Garpar, son of Babakhan</persName>
+   <persName type="variant" xml:lang="hy">Գ(ա)սպ(ա)ր</persName>
+   <note>Wrote the restoration colophon in MS. Arm. d. 7 on 15 August 1716. Baronian and Conybeare give his name as Garpar and his father’s as Babakhan.</note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem3 -->
+</person>
+
+<person xml:id="person_207">
+   <persName type="display">Yakob IV, Catholicos of Ejmiatsin</persName>
+   <persName type="variant" xml:lang="hy">Յակոբ կ(ա)թ(ո)ղ(ի)կոսի</persName>
+   <note>Sargis names him as catholicos in the dating formula of the 1657 colophon of MS. Arm. d. 7.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q3157556"><title>Wikidata</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/137362323"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</person>
+
+<person xml:id="person_208">
+   <persName type="display">Grigor Vardapet, superior of Mak‘enots</persName>
+   <persName type="variant" xml:lang="hy">Գրիգոր վ(ա)րդ(ա)պ(ե)տի</persName>
+   <note>Sargis names him as superior of the monastery of Mak‘enots in the dating formula of the 1657 colophon of MS. Arm. d. 7.</note>
+   <note type="bibliography"><bibl><ref target="https://digilib.aua.am/book/1346/1612/11335/?lang=en">Łewond Ališan, Sisakan, §32, on Grigor’s tenure in 1657</ref></bibl></note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</person>
+
+<person xml:id="person_209">
+   <persName type="display">Shah Abbas II the Younger</persName>
+   <persName type="variant" xml:lang="hy">փոքր Շահ Ապասին</persName>
+   <note>Sargis dates the copying of MS. Arm. d. 7 in 1657 to his reign.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q287081"><title>Wikidata</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/121429725"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</person>
+
+<person xml:id="person_210">
+   <persName type="display">Ghazakh Khan of Erivan</persName>
+   <persName type="variant" xml:lang="hy">Ղազախ խանի</persName>
+   <note>Son of Najaphghulu. Sargis names him as khan of Erivan in the dating formula of the 1657 colophon of MS. Arm. d. 7.</note>
+   <note type="bibliography"><bibl><ref target="https://digilib.aua.am/book/3152/3702/24333/?lang=en">T. Hakobyan, History of Yerevan (1500–1800), chronological table of governors, entry for 1657</ref></bibl></note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</person>
                 
             <person xml:id="person_9963139">
                <persName type="variant" subtype="surenameFirst" source="LC">
