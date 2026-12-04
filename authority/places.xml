@@ -69,6 +69,76 @@
    <!-- ../collections/armenian/MS_Arm_d_2.xml#MS_Arm_d_2%2Ditem1 -->
 </place>
 
+   <place type="settlement" xml:id="place_5">
+   <placeName type="index">Barkis</placeName>
+   <placeName type="variant" xml:lang="hy">Բարկիս</placeName>
+   <note>Village in Gegham where Sargis settled and copied MS. Arm. d. 7 in 1657.</note>
+   <note type="bibliography"><bibl><ref target="https://digilib.aua.am/book/1346/1612/11338/?lang=en">Łewond Ališan, Sisakan, §35, on Barkis and the 1657 colophon</ref></bibl></note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</place>
+
+<place type="region" xml:id="place_6">
+   <placeName type="index">Gegham</placeName>
+   <placeName type="variant" xml:lang="hy">Գեղեմայ</placeName>
+   <note>Province containing Barkis. Sargis also names Melik Bek as melik of Gegham in the dating formula of MS. Arm. d. 7.</note>
+   <note type="bibliography"><bibl><ref target="https://arar.sci.am/dlibra/publication/192701/edition/175069?language=en">Արմեն Ղարագյոզյան, Գեղամա երկիրն աշխարհագրական անվանումներում (2004)</ref></bibl></note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</place>
+
+<place type="settlement" xml:id="place_7">
+   <placeName type="index">Goris</placeName>
+   <placeName type="variant" xml:lang="hy">Գորիսոյ</placeName>
+   <note>Sargis names Goris in Ghaphan as his native village in the colophon of MS. Arm. d. 7.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q89392970"><title>Wikidata</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</place>
+
+<place type="region" xml:id="place_8">
+   <placeName type="index">Ghaphan</placeName>
+   <placeName type="variant" xml:lang="hy">Ղափանայ</placeName>
+   <note>Province in which Sargis places his native village of Goris in the colophon of MS. Arm. d. 7.</note>
+   <note type="bibliography"><bibl><ref target="https://www.matenadaran.am/ftp/el_gradaran/Persian_Decrees_of_Matenadaran_vol_III.pdf#page=114">Persian Decrees of the Matenadaran, vol. III, on Kapan or Kapanat‘ Ulkā</ref></bibl></note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</place>
+
+<place type="settlement" xml:id="place_9">
+   <placeName type="index">Yerevan</placeName>
+   <placeName type="variant">Erivan</placeName>
+   <placeName type="variant" xml:lang="hy">Երեվանայ</placeName>
+   <note>Ghazakh Khan’s jurisdiction in the 1657 colophon of MS. Arm. d. 7. The restoration colophon of 1716 identifies the binder Vardan as Երեւանցի, of Erivan.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q1953"><title>Wikidata</title></ref></item>
+         <item><ref target="https://vocab.getty.edu/page/tgn/7012650"><title>Getty TGN</title></ref></item>
+         <item><ref target="https://pleiades.stoa.org/places/863922"><title>Pleiades</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/4098059-5"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem3 -->
+</place>
+
+<place type="settlement" xml:id="place_10">
+   <placeName type="index">Echmiadzin</placeName>
+   <placeName type="variant">Ejmiatsin</placeName>
+   <placeName type="variant">Etchmiadzin</placeName>
+   <placeName type="variant" xml:lang="hy">Էջմիածնայ</placeName>
+   <note>Named as the see of Catholicos Yakob IV in the dating formula of MS. Arm. d. 7.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q183394"><title>Wikidata</title></ref></item>
+         <item><ref target="https://vocab.getty.edu/page/tgn/7012670"><title>Getty TGN</title></ref></item>
+         <item><ref target="https://pleiades.stoa.org/places/863815"><title>Pleiades</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/4478190-8"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</place>
+
 
             
             <place type="settlement" xml:id="place_1341">
@@ -357,6 +427,18 @@
    <orgName type="variant" xml:lang="hy">սուրբ Սարգիս</orgName>
    <note>The institution in Urfa to which the scribe records presenting MS. Arm. d. 8 through Archbishop Mkhithar and Bishop Astuacatur.</note>
    <!-- ../collections/armenian/MS_Arm_d_8.xml#MS_Arm_d_8%2Ditem2 -->
+</org>
+
+<org xml:id="org_4">
+   <orgName type="display">Monastery of Mak‘enots</orgName>
+   <orgName type="variant" xml:lang="hy">ս(ուր)բ ուխտիս Մաքենոց</orgName>
+   <note>The community named in the dating formula of MS. Arm. d. 7, which identifies Grigor Vardapet as its superior in 1657.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q3280748"><title>Wikidata</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
 </org>
          
          <org xml:id="org_3025">
