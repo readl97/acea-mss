@@ -139,6 +139,78 @@
    <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
 </place>
 
+<place type="region" xml:id="place_11">
+   <placeName type="index">Ekełeacʿ</placeName>
+   <placeName type="variant">Acilisene</placeName>
+   <placeName type="variant" xml:lang="hy">եկեղեայց</placeName>
+   <note>District in which Nersēs copied MS. Arm. d. 4 in 1335 at the monastery of St Kirakos and the Holy Cross.</note>
+   <note type="links">
+      <list type="links">
+         <item>
+            <ref target="https://www.wikidata.org/wiki/Q5637035">
+               <title>Wikidata</title>
+            </ref>
+         </item>
+         <item>
+            <ref target="https://pleiades.stoa.org/places/874310">
+               <title>Pleiades</title>
+            </ref>
+         </item>
+      </list>
+   </note>
+   <note type="bibliography">
+      <bibl>
+         <ref target="https://www.iranicaonline.org/articles/ekeleac/">James R. Russell, “Ekełeacʿ”, Encyclopaedia Iranica, VIII/3, p. 288</ref>
+      </bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+</place>
+
+<place type="mountain" xml:id="place_12">
+   <placeName type="index">Mount Bethno</placeName>
+   <placeName type="variant" xml:lang="hy">բըթնոյ</placeName>
+   <note>Mountain at whose foot Nersēs locates the monastery of St Kirakos and the Holy Cross in the colophon of MS. Arm. d. 4.</note>
+   <note type="bibliography">
+      <bibl>
+         <ref target="https://catalog.mechitar.org/notices/3e63fe3c-98d5-4486-9203-fa8d28a51c42">Venice, Mekhitarist Library, MS 712 (old no. 661), f. 241r, colophon of 1339</ref>
+      </bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+</place>
+
+<place type="settlement" xml:id="place_13">
+   <placeName type="index">Tʿiluxarj</placeName>
+   <placeName type="variant" xml:lang="hy">Թիլուխարձէն</placeName>
+   <note>Village named by Melikʿšah as his place of origin in the principal colophon of MS. Arm. d. 4.</note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+</place>
+
+<place type="settlement" xml:id="place_14">
+   <placeName type="index">Erzurum</placeName>
+   <placeName type="variant" xml:lang="hy">յԱրզրում</placeName>
+   <note>City named in the notice of the famine of 1606 in MS. Arm. d. 4, f. 332r.</note>
+   <note type="links">
+      <list type="links">
+         <item>
+            <ref target="https://www.wikidata.org/wiki/Q122803">
+               <title>Wikidata</title>
+            </ref>
+         </item>
+         <item>
+            <ref target="https://vocab.getty.edu/page/tgn/7017539">
+               <title>Getty TGN</title>
+            </ref>
+         </item>
+         <item>
+            <ref target="https://pleiades.stoa.org/places/874373">
+               <title>Pleiades</title>
+            </ref>
+         </item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem9 -->
+</place>
+
 
             
             <place type="settlement" xml:id="place_1341">
@@ -439,6 +511,18 @@
       </list>
    </note>
    <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+</org>
+
+<org xml:id="org_5">
+   <orgName type="display">Monastery of St Kirakos (Cyriacus) and the Holy Cross</orgName>
+   <orgName type="variant" xml:lang="hy">վանքս սրբոյն կիրակոսի եւ ս(ուր)բ նշանիս</orgName>
+   <note>Monastery at the foot of Mount Bethno in Ekełeacʿ where Nersēs copied MS. Arm. d. 4 in 1335.</note>
+   <note type="bibliography">
+      <bibl>
+         <ref target="https://catalog.mechitar.org/notices/3e63fe3c-98d5-4486-9203-fa8d28a51c42">Venice, Mekhitarist Library, MS 712 (old no. 661), f. 241r, naming the hermitage of St Kirakos in 1339</ref>
+      </bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
 </org>
          
          <org xml:id="org_3025">
