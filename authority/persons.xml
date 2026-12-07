@@ -1598,6 +1598,119 @@
    <note type="bibliography"><bibl><ref target="https://digilib.aua.am/book/3152/3702/24333/?lang=en">T. Hakobyan, History of Yerevan (1500–1800), chronological table of governors, entry for 1657</ref></bibl></note>
    <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
 </person>
+
+<person xml:id="person_211">
+   <persName type="display">Nersēs, scribe of MS. Arm. d. 4</persName>
+   <persName type="variant" xml:lang="hy">ներսէսի</persName>
+   <note>The monk Nersēs copied the Gospel book in Armenian year 784 (1335). He is named on f. 161v and in the principal colophon on ff. 328r–330v.</note>
+   <note type="bibliography">
+      <bibl>
+         <ref target="https://digilib.aua.am/book/1585/1960/15835/?lang=en">Armenian colophons, 1335, colophon of the Gospel book commissioned by Melikʿšah</ref>
+      </bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem10 -->
+</person>
+
+<person xml:id="person_212">
+   <persName type="display">Melikʿšah of Tʿiluxarj</persName>
+   <persName type="variant" xml:lang="hy">մելիքշահս</persName>
+   <note>Commissioned MS. Arm. d. 4 from his own earnings in 1335. The principal colophon names his son, the priest Stepʿanos, and his grandson Sargis.</note>
+   <note type="bibliography">
+      <bibl>
+         <ref target="https://digilib.aua.am/book/1585/1960/15835/?lang=en">Armenian colophons, 1335, colophon of the Gospel book commissioned by Melikʿšah</ref>
+      </bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+</person>
+
+<person xml:id="person_213">
+   <persName type="display">Stepʿanos, priest and son of Melikʿšah</persName>
+   <persName type="variant" xml:lang="hy">ստեփանոս քահանայի</persName>
+   <persName type="variant" xml:lang="hy">Ստեփանոս էրիցու</persName>
+   <note>Named as the son of the patron Melikʿšah in the 1335 colophon of MS. Arm. d. 4. He later sold the Gospel book to the priest Dawit, who names him in the purchase notice on f. 331r.</note>
+   <note type="bibliography">
+      <bibl>
+         <ref target="https://digilib.aua.am/book/1585/1960/15835/?lang=en">Armenian colophons, 1335, colophon of the Gospel book commissioned by Melikʿšah</ref>
+      </bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem6 -->
+</person>
+
+<person xml:id="person_214">
+   <persName type="display">Dawit, priest and owner of MS. Arm. d. 4</persName>
+   <persName type="variant" xml:lang="hy">Դաւիթ երէց</persName>
+   <note>Bought MS. Arm. d. 4 from the priest Stepʿanos. In a witnessed declaration dated 15 May 1341, he directed that the book pass to his four sons after his death.</note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem6 -->
+</person>
+
+<person xml:id="person_215">
+   <persName type="display">Martiros the solitary</persName>
+   <persName type="variant" xml:lang="hy">Մարտիրոս միայնակեցն</persName>
+   <note>A notice on f. 331v of MS. Arm. d. 4 asks readers to remember Martiros and his parents in prayer.</note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem7 -->
+</person>
+
+<person xml:id="person_216">
+   <persName type="display">Salomon, priest and owner of MS. Arm. d. 4</persName>
+   <persName type="variant" xml:lang="hy">Սողոմոն երէցն</persName>
+   <persName type="variant">Sołomon</persName>
+   <note>Son of Tēr Karapet. In a notice on f. 331v he records buying MS. Arm. d. 4 for 800 Erznka spitaks.</note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem8 -->
+</person>
+
+<person xml:id="person_217">
+   <persName type="display">Pałtasar, owner of MS. Arm. d. 4</persName>
+   <persName type="variant" xml:lang="hy">Պաղտասարս</persName>
+   <note>Records buying MS. Arm. d. 4 from Tēr Astuacatur in an undated ownership notice on f. 332r.</note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem9 -->
+</person>
+
+<person xml:id="person_218">
+   <persName type="display">Tēr Astuacatur, seller of MS. Arm. d. 4</persName>
+   <persName type="variant" xml:lang="hy">Տ(է)ր Ա(ստուա)ծատրէն</persName>
+   <note>Pałtasar names him as the seller of the Gospel book in the ownership notice on f. 332r of MS. Arm. d. 4.</note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem9 -->
+</person>
+
+<person xml:id="person_219">
+   <persName type="display">Petros, binder of MS. Arm. d. 4</persName>
+   <note>Son of Tʿoros. On f. 1v of MS. Arm. d. 4 he records binding the Gospel book in Armenian year 1196 (1747).</note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem2 -->
+</person>
+
+<person xml:id="person_220">
+   <persName type="display">Lewon IV, king of Cilician Armenia</persName>
+   <persName type="variant" xml:lang="hy">լեւոնի որդոյ աւշնի</persName>
+   <note>Son of Ōšin. The 1335 colophon of MS. Arm. d. 4 dates the copying to his reign.</note>
+   <note type="links">
+      <list type="links">
+         <item>
+            <ref target="https://www.wikidata.org/wiki/Q777333">
+               <title>Wikidata</title>
+            </ref>
+         </item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+</person>
+
+<person xml:id="person_221">
+   <persName type="display">Yakob II of Anazarbus, catholicos</persName>
+   <persName type="variant" xml:lang="hy">յակովբայ</persName>
+   <note>Named as catholicos in the dating clause of the 1335 colophon of MS. Arm. d. 4, during his first tenure (1327–1341).</note>
+   <note type="links">
+      <list type="links">
+         <item>
+            <ref target="https://www.wikidata.org/wiki/Q3036370">
+               <title>Wikidata</title>
+            </ref>
+         </item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+</person>
                 
             <person xml:id="person_9963139">
                <persName type="variant" subtype="surenameFirst" source="LC">
