@@ -1711,6 +1711,55 @@
    </note>
    <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
 </person>
+
+<person xml:id="person_222">
+   <persName type="display">Petros, copyist of MS. Arm. f. 5</persName>
+   <persName type="variant" xml:lang="hy">Պետրոսի</persName>
+   <note>Describes himself as an exile in the copying notice on f. 137r. Copied the manuscript at the hermitage of Tełeneac‘ with the assistance of Brother Astuacatur. His possible identity with Petros, the recipient named on f. 219v, remains unresolved.</note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem4 -->
+</person>
+
+<person xml:id="person_223">
+   <persName type="display">Astuacatur, assistant to the copyist of MS. Arm. f. 5</persName>
+   <persName type="variant" xml:lang="hy">եղբաւր Ա(ստուա)ծատրոյ</persName>
+   <note>Brother Astuacatur is named on f. 137r as assisting Petros in copying the manuscript.</note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem4 -->
+</person>
+
+<person xml:id="person_224">
+   <persName type="display">Paulos, owner of the exemplar of MS. Arm. f. 5</persName>
+   <persName type="variant" xml:lang="hy">Պաւղոսի</persName>
+   <note>Named in the copying notice on f. 137r as the owner of the exemplar used by Petros. His relationship to the persons commemorated as Paulos on ff. 210v and 219v is not established.</note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem4 -->
+</person>
+
+<person xml:id="person_225">
+   <persName type="display">Sargis, scribe associated with MS. Arm. f. 5</persName>
+   <note>Named in a notice on f. 62r. Baronian and Conybeare associate him with occasional assistance in copying the manuscript following the injury recorded on ff. 58v–59r (1918, col. 173).</note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem2 -->
+</person>
+
+<person xml:id="person_226">
+   <persName type="display">Vahram, surnamed Paulos</persName>
+   <persName type="variant" xml:lang="hy">Վահրմայ</persName>
+   <persName type="variant" xml:lang="hy">Պաւղոսին</persName>
+   <note>Commemorated as a youth in the memorial notice on f. 210v of MS. Arm. f. 5. His possible identity with Paulos, commemorated on f. 219v, remains unresolved.</note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem5 -->
+</person>
+
+<person xml:id="person_227">
+   <persName type="display">Petros, recipient of MS. Arm. f. 5</persName>
+   <persName type="variant" xml:lang="hy">Պետրոսի</persName>
+   <note>Named as the recipient of the manuscript in the memorial notice on f. 219v. His possible identity with the copyist named on f. 137r remains unresolved.</note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem5 -->
+</person>
+
+<person xml:id="person_228">
+   <persName type="display">Paulos, commemorated on f. 219v of MS. Arm. f. 5</persName>
+   <persName type="variant" xml:lang="hy">Պաւղոսի</persName>
+   <note>The unnamed speaker of the memorial notice on f. 219v describes him as his son and records that he died at sea. His possible identity with Vahram, surnamed Paulos, remains unresolved.</note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem5 -->
+</person>
                 
             <person xml:id="person_9963139">
                <persName type="variant" subtype="surenameFirst" source="LC">
