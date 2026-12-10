@@ -211,6 +211,20 @@
    <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem9 -->
 </place>
 
+<place type="settlement" xml:id="place_15">
+   <placeName type="index">Bjni</placeName>
+   <placeName type="variant">Bedschni</placeName>
+   <placeName type="variant" xml:lang="hy">Բջնի</placeName>
+   <placeName type="variant" xml:lang="hy">Բջնոյ</placeName>
+   <note>Settlement within whose bounds Petros locates the hermitage of Tełeneac‘ in the copying notice on f. 137r of MS. Arm. f. 5. Modern Bjni is in Kotayk Province, Armenia.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q1280781"><title>Wikidata</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem4 -->
+</place>
+
 
             
             <place type="settlement" xml:id="place_1341">
@@ -479,7 +493,7 @@
 
          
          
-      <listOrg>
+<listOrg>
          <org xml:id="org_1">
    <orgName type="display">Convent of St James, Jerusalem</orgName>
    <orgName type="variant" xml:lang="hy">սուրբ Յակոբայ</orgName>
@@ -523,6 +537,23 @@
       </bibl>
    </note>
    <!-- ../collections/armenian/MS_Arm_d_4.xml#MS_Arm_d_4%2Ditem5 -->
+</org>
+
+<org xml:id="org_6">
+   <orgName type="display">Hermitage of Tełeneac‘</orgName>
+   <orgName type="variant">Teghenyats Monastery</orgName>
+   <orgName type="variant">Theleniq</orgName>
+   <orgName type="variant" xml:lang="hy">Թեղենեաց</orgName>
+   <note>Hermitage within the bounds of Bjni where Petros copied MS. Arm. f. 5, as recorded on f. 137r. Identified with Teghenyats Monastery near Buzhakan.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q13052933"><title>Wikidata</title></ref></item>
+      </list>
+   </note>
+   <note type="bibliography">
+      <bibl><ref target="https://arar.sci.am/dlibra/publication/190529/edition/173041/content">V. M. Petrosyanc‘, “Թեղենյաց վանքը իբրև մշակութային կենտրոն”, Patma-banasirakan handes 1 (1982), pp. 121–129.</ref></bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem4 -->
 </org>
          
          <org xml:id="org_3025">
