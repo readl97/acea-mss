@@ -1,17 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_88">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>OXFORD ARMENIAN MANUSCRIPTS CATALOGUE ONLINE</title>
-            <funder>JISC-??-</funder>
-            <principal>Gillian Evison</principal>
+            <title>MS. Arm. f. 5</title>
+            <funder>[Agreed Bodleian funding statement still to be supplied]</funder>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>Sukias Baronian</persName>
+            </respStmt>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>F. C. Conybeare</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Cataloguer</resp>
+               <resp when="2026">Encoding</resp>
+               <persName>Lewis Read</persName>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Bodleian Library</publisher>
-            <date calendar="#Gregorian">[Date when first made available]</date>
+            <date calendar="#Gregorian">[Date of first online publication to be confirmed]</date>
             <pubPlace>
                <address>
                   <addrLine>Department of Special Collections</addrLine>
@@ -20,16 +32,18 @@
                   <settlement>Oxford</settlement>
                   <postCode>OX1 3BG</postCode>
                   <addrLine>
-                     <ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian Library</ref>
+                     <ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian
+                        Library</ref>
                   </addrLine>
                   <addrLine>
                      <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
                   </addrLine>
                </address>
             </pubPlace>
-            <idno>OCIMCO</idno>
             <idno type="msID">MS_Arm_f_5</idno>
-            <idno type="catalogue">Armenian</idno>
+            <idno type="catalogue">
+               Armenian
+            </idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc xml:id="MS_Arm_f_5" xml:lang="en">
@@ -40,149 +54,223 @@
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
                   <collection type="main">MSS. Arm. f.</collection>
-                  <idno type="shelfmark">MS. Arm. f. 5</idno><idno type="ieArk">ark:29072/x008612p79bb</idno><idno type="crArk">ark:29072/x005741s961g</idno>
+                  <idno type="shelfmark">MS. Arm. f. 5</idno>
+                  <idno type="ieArk">ark:29072/x008612p79bb</idno>
+                  <idno type="crArk">ark:29072/x005741s961g</idno>
                </msIdentifier>
+
                <msContents>
-                  <summary>Gregory of Narek, 13th cent.</summary>
-                  <msItem xml:id="MS_Arm_f_5-item1" n="1">
-                     <author key="person_84">Grigor, Narekatsʻi, Saint, <date calendar="#Gregorian" from="0951" to="1003">951-1003.</date></author>
-                     <title xml:lang="en" key="work_601">Book of Lamentations</title>
-                     <title xml:lang="xcl-Latn-x-hmb" key="work_601">Matean Ołbergut'ean</title>
-                     <title xml:lang="hy" key="work_601">Մատեան ողբերգութեան</title>
+                  <summary><persName key="person_84">Grigor Narekac‘i</persName>, <title key="work_601">Մատեան ողբերգութեան (Book of Lamentations)</title>. The extant text begins with the closing doxology of Prayer 1 on f. [1r] and breaks off in Prayer 87 § Բ on f. 281v. Prayers 39 and 84 are lost in textual gaps.</summary>
+                  <msItem xml:id="MS_Arm_f_5-item1">
+                     <locus from="[1r]" to="281v">ff. [1r]–281v</locus>
+                     <title xml:lang="en" key="work_601"><persName key="person_84">Grigor Narekac‘i</persName>, Մատեան ողբերգութեան</title>
                      <textLang mainLang="hy">Armenian</textLang>
-                     <listBibl>
-                        <bibl><ref target="https://archive.org/details/catalogueofarmen00bodl/page/n97/mode/2up?view=theater">Baronian and Conybeare, Catalogue of the Armenian manuscripts in the
-                           Bodleian Library, no. 77, p. 173.</ref></bibl>
-                     </listBibl>
+                     <note type="contents-detail">The manuscript is defective at the beginning and end, and no final colophon survives. The first surviving rubric, for Prayer 2, occurs on f. [1r], while the last surviving prayer (Prayer 87) begins on f. 280v.</note>
+                     <note type="contents-detail">
+                        <p>Prayer inventory</p>
+                        <p>The following inventory presents the prayers in the order in which they occur in the manuscript. The numbering follows the critical edition of P. M. Xačʿatryan and A. A. Łazinyan (Yerevan, 1985), as reproduced in <title>Matenagirkʿ Hayocʿ</title>, XII (Antelias, 2008), pp. 47–605. The Armenian headings are transcribed from the manuscript, with supplied text indicated by square brackets.</p>
+                        <p>The numbering of the prayers in the manuscript occasionally diverges from that of the edition. Prayer 54 follows directly upon Prayer 53 on f. 146v, although the barred numeral is uncertain. The first securely identifiable discrepancy occurs on f. 149v, where Prayer 55 bears the numeral ԾԴ (54). Prayers 62 and 63 occur in reverse order, with Prayer 63 beginning on f. 174v and Prayer 62 on f. 178v. The manuscript numbering agrees with that of the edition again at Prayer 76 (f. 245r).</p>
+                        <p>f. [1r]. Prayer 1. Closing doxology survives.</p>
+                        <p>f. [1r]. Prayer 2. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի առ նոյն աղերս մաղթանաց բանի, ի խորոց սրտից խաւսք ընդ Աստուծոյ, բան Բ</p>
+                        <p>f. 5r. Prayer 3. Նորին հսկողի ի նոյն խորհուրդ</p>
+                        <p>f. 9v. Prayer 4. Վերստին յաւելուած նորին հսկողի, ի նոյն խորհուրդ ասացեալ բան չորս</p>
+                        <p>f. 10r. Prayer 5. Վերստին յաւելուած կրկին հեծութեան նորին ի նոյն խորհուրդ բան հինգ</p>
+                        <p>f. 14r. Prayer 6. Վերստին յաւելուած նորին հսկողի ի նոյն խորհուրդ բան վեց</p>
+                        <p>f. 16v. Prayer 7. Նորին ի նոյն խորհուրդ բան Է։ Ասացեալ նորին հսկողի</p>
+                        <p>f. 18v. Prayer 8. Վերստին յաւելուած նորին ի նոյն խորհուրդ բան Ը</p>
+                        <p>f. 20r. Prayer 9. Վերստին յաւելուած նորին, ասացեալ ի նոյն խորհուրդ բան Թ</p>
+                        <p>f. 22v. Prayer 10. Վերստին յաւելուած կրկին հեծութեան, ի խորոց սրտից խաւսք ընդ Աստուծոյ ասացեալ բան Ժ</p>
+                        <p>f. 24r. Prayer 11. Opening lost. First surviving text.</p>
+                        <p>f. 26v. Prayer 12. Վերստին յաւելուած նորին հսկողի բան ի խորոց սրտից խաւսք ընդ Աստուծոյ, բան ԺԲ</p>
+                        <p>f. 28v. Prayer 13. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի խաւսք ընդ Աստուծոյ, բան տասներեք</p>
+                        <p>f. 30r. Prayer 14. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի խաւսք ընդ Աստուծոյ, բան տասնեւչորս</p>
+                        <p>f. 33r. Prayer 15. Նորին հսկողի ասացեալ նոյն բան ԺԵ</p>
+                        <p>f. 36v. Prayer 16. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի խաւսք ընդ Աստուծոյ բան ԺԶ</p>
+                        <p>f. 37v. Prayer 17. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի ասացեալ բան տասնեւթն</p>
+                        <p>f. 39v. Prayer 18. Վերստին յաւելուած նորին հսկողի ասացեալ խաւսք ընդ Աստուծոյ բան տասնեւութ</p>
+                        <p>f. 43v. Prayer 19. Նոր ասացեալ ի նոյն խորհուրդ։ Բան տասնեւինն։</p>
+                        <p>f. 46v. Prayer 20. Վերստին յաւելուած ի նոյն աղերս մախթանաց ասացեալ նորին հսկողի, բան քսան։</p>
+                        <p>f. 51r. Prayer 21. Վերստին յաւելուած նորին Հսկող առ նոյն խորհուրդ խաւսք ընդ Աստուծոյ։</p>
+                        <p>f. 53r. Prayer 22. Վերստին յաւելուած նորին Հսկողի ասացեալ ի խորոց սրտի խաւսք ընդ Աստուծոյ։ Բան քսանեւբ։</p>
+                        <p>f. 55r. Prayer 23. Վերստին յաւելուած կրկին հեծութեան առ նոյն աղերս խաւսք ընդ Աստուծոյ։</p>
+                        <p>f. 59r. Prayer 24. Վերստին յաւելուած նորին Հսկողի առ նոյն աղերս մաղթանաց խաւսք ընդ Աստուծոյ։</p>
+                        <p>f. 62r. Prayer 25. Վերստին յաւելուած կրկին հեծութեան։ Նորին ասացեալ խաւսք ընդ Աստուծոյ։</p>
+                        <p>f. 67r. Prayer 26. Opening lost. First surviving text in § Բ.</p>
+                        <p>f. 68v. Prayer 27. Վերստին յաւելուած նորին Հսկողի առ նոյն աղերս մաղթանաց ասացեալ խաւսք ընդ Աստուծոյ։</p>
+                        <p>f. 73v. Prayer 28. Վերստին յաւելուած նորին Հսկողի ի նոյն աղերս մաղթանաց խաւսք ընդ Աստուծոյ։</p>
+                        <p>f. 77r. Prayer 29. Վերստին յաւելուած ի նոյն ասացեալ խաւսք ընդ Աստուծոյ, բան քսանեւինն։</p>
+                        <p>f. 81v. Prayer 30. Վերստին յաւելուած կրկին հեծութեան նորին ասացեալ խաւսք։</p>
+                        <p>f. 86v. Prayer 31. Վերստին յաւելուած առ նոյն աղերս ն[ո]րին Հսկողի ասացեալ խաւսք ընդ Աստուծոյ բան։</p>
+                        <p>f. 88r. Prayer 32. Վերստին յաւելուած նորին Հսկողի առ նոյն աղերս բան խաւսք։</p>
+                        <p>f. 92r. Prayer 33. Վերստին յաւելուած նորին Հսկողի ասացուած ի նոյն բանս աղերս մաղթանաց բան։</p>
+                        <p>f. 97r. Prayer 34. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս մախթանաց ասացեալ խաւսք ընդ Աստուծոյ, բան դ</p>
+                        <p>f. 104r. Prayer 35. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս բանից ասացեալ խաւսք ընդ Աստուծոյ</p>
+                        <p>f. 106r. Prayer 36. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս խաւսք ընդ Աստուծոյ ասացեալ բան երեսունու վեց</p>
+                        <p>f. 107v. Prayer 37. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս մախթանաց ասացեալ խաւսք ընդ Աստուծոյ, բան</p>
+                        <p>f. 109v. Prayer 38. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս մախթանաց խաւսք ընդ Աստուծոյ ասացեալ, բան երեսուն եւ ութ։</p>
+                        <p>ff. 110v–111r. Prayer 39. Lost in the gap.</p>
+                        <p>f. 111r. Prayer 40. … մախթանաց ասացեալ խաւսք ընդ Աստուծոյ, բան Խ։ (End of rubric.)</p>
+                        <p>f. 112v. Prayer 41. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս խաւսք ընդ Աստուծոյ, բան ԽԱ</p>
+                        <p>f. 113r. Prayer 42. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս մախթանաց ասացեալ ի խորոց սրտից խաւսք ընդ Աստուծոյ, բան ԽԲ</p>
+                        <p>f. 114r. Prayer 43. Վերստին Յաւելուած նոր Հսկողի առ նոյն աղերս մախթանացեալ ասացեալ խաւսք ընդ Աստուծոյ, բան ԽԳ</p>
+                        <p>f. 115r. Prayer 44. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս մախթանաց ասացեալ խաւսք ընդ Աստուծոյ, բան ԽԴ</p>
+                        <p>f. 117r. Prayer 45. Opening lost. First surviving text in § Ա.</p>
+                        <p>f. 120r. Prayer 46. Վերստին Յաւելուած նորին Հսկողի ասացեալ</p>
+                        <p>f. 122v. Prayer 47. Վերստին Յաւելուած նորին Հսկողի առ նոյն խորհուրդ ասացեալ, բան ԽԷ</p>
+                        <p>f. 124r. Prayer 48. Վերստին յաւելուած նորին հսկողի։ Բան։</p>
+                        <p>f. 131r. Prayer 49. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս բանիս խաւսք։</p>
+                        <p>f. 133r. Prayer 50. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի առ նոյն աղերս մաղթանաց, բանի ի խորոց սրտից խաւսք։</p>
+                        <p>f. 137v. Prayer 51. Նորին հսկողի ի խորոց սրտից խաւսք ընդ Աստուծոյ</p>
+                        <p>f. 141r. Prayer 52. Նորին հսկողի առ նոյն խորհուրդ խաւսք, աստուծոյ։</p>
+                        <p>f. 143r. Prayer 53. Վերստին յաւելուած կրկին հեծութեան նորին ի նոյն խորհուրդ։</p>
+                        <p>f. 146v. Prayer 54. Վերստին յաւելուած նորին հսկողի ի նոյն խորհուրդ։</p>
+                        <p>f. 149r. Prayer 55. Վերստին յաւելուած նորին ասացեալ ի նոյն խորհուրդ բան։ (MS ԾԴ on f. 149v.)</p>
+                        <p>f. 152v. Prayer 56. Վերստին յաւելուած նորին հսկողի ի նոյն խորհուրդ բան։ (MS ԾԵ.)</p>
+                        <p>f. 155v. Prayer 57. Վերստին յաւելուած նորին ասացեալ ի նոյն խորհուրդ։ (MS ԾԶ.)</p>
+                        <p>f. 157v. Prayer 58. Նորին հսկողի ի նոյն խորհուրդ, խաւսք ընդ Աստուծոյ բան։ (MS ԾԷ.)</p>
+                        <p>ff. 160r–160v. Prayer 59. Վերստին յաւելուած նորին հսկողի խաւսք ընդ Աստուծոյ բան։ (MS ԾԸ.)</p>
+                        <p>f. 162v. Prayer 60. Վերստին յաւելուած նորին հսկողի ի նոյն խորհուրդ։ (MS ԾԹ.)</p>
+                        <p>f. 169v. Prayer 61. Վերստին յաւելուած նորին հսկողի ի նոյն խորհուրդ, խաւսք ընդ Աստուծոյ։ (MS Կ.)</p>
+                        <p>f. 174v. Prayer 63. Վերստին յաւելուած նորին հսկողի ի նոյն խորհուրդ։ Ասացեալ։ (MS ԿԱ.)</p>
+                        <p>f. 178v. Prayer 62. Վերստին յաւելուած նորին հսկողի ասացեալ ի նոյն խորհուրդ բան։</p>
+                        <p>f. 180v. Prayer 64. Վերստին յաւելուած կրկին հեծութեան նորին ասացուած խաւսք։ (MS ԿԳ.)</p>
+                        <p>f. 183r. Prayer 65. Վերստին յաւելուած նորին ասացեալ առ նոյն ասացեալ ի խորոց խաւսք։ (MS ԿԴ.)</p>
+                        <p>f. 188r. Prayer 66. Վերստին յաւելուած նորին հսկողի ի խորոց սրտից խաւսք։ (MS ԿԵ.)</p>
+                        <p>f. 197r. Prayer 67. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի աղերս մաղթանաց խաւսք ընդ Աստուծոյ բան։ (MS ԿԶ.)</p>
+                        <p>f. 200r. Prayer 68. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս խաւսք ընդ Աստուծոյ ասացեալ ի խորոց սրտից։ (MS ԿԷ.)</p>
+                        <p>f. 204v. Prayer 69. Վերստին յաւելուած կրկին նորին հսկողի առ նոյն աղերս մաղթանաց խաւսք ընդ Աստուծոյ։ (MS ԿԸ.)</p>
+                        <p>f. 207v. Prayer 70. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս մաղթանաց խաւսք ասացեալ ընդ Աստուծոյ։ (MS ԿԹ.)</p>
+                        <p>f. 210v. Prayer 71. Վերստին յաւելուած նորին հսկողի առ նոյն ասացեալ խաւսք ընդ Աստուծոյ բան թանասուն։ (MS Հ.)</p>
+                        <p>f. 216v. Prayer 72. Վերստին Յաւելուած նորին Հսկողի առ նոյն աղերս մախթանաց ասացեալ խաւսք ընդ Աստուծոյ, բան ՀԱ։</p>
+                        <p>f. 220r. Prayer 73. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս մաղթանաց ասացեալ խաւսք ընդ Աստուծոյ բան թանասուն եւ բ։ (MS ՀԲ.)</p>
+                        <p>f. 224r. Prayer 74. Վերստին յաւելուած նորին հսկողի ի խորոց սրտից ասացեալ խաւսք ընդ Աստուծոյ բան թանասուն գ։ (MS ՀԳ.)</p>
+                        <p>f. 228v. Prayer 75. Վերստին յաւելուած կրկին հեծութեան առ նոյն ասացեալ խաւսք ընդ Աստուծոյ բան։ (MS ՀԴ. The initial on f. 234v begins § Է, with ՀԵ inferred.)</p>
+                        <p>f. 245r. Prayer 76. Վերստին յաւելուած։</p>
+                        <p>f. 248r. Prayer 77. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի առ նոյն աղերս մաղթանաց։</p>
+                        <p>f. 251v. Prayer 78. Վերստին յաւելուած կրկին հեծութեան առ նոյն աղերս մաղթանաց ասացեալ խաւսք ընդ աստուծոյ</p>
+                        <p>f. 255v. Prayer 79. Վերստին յաւելու[ած նորին հեծութեան] առ նոյն աղերս մաղթանաց խաւսք ընդ աստուծոյ</p>
+                        <p>f. 261r. Prayer 80. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս մաղթանաց բանի ի խորոց սրտից խաւսք</p>
+                        <p>f. 265r. Prayer 81. Վերստին յաւելուած նորին հսկողի ասաց Առ նոյն աղերս մաղթանաց խաւսք ընդ աստուծոյ. բան ութսուն եւ մէկ</p>
+                        <p>f. 268r. Prayer 82. Opening lost. First surviving text in § Ա.</p>
+                        <p>f. 273r. Prayer 83. Վերստին յաւելուած կրկին հեծութեան նորին հսկողի առ նոյն աղերս մաղթանաց ասացեալ խաւսք ընդ աստուծոյ. բան Ձգ</p>
+                        <p>ff. 277v–278r. Prayer 84. Lost in the gap.</p>
+                        <p>f. 278r. Prayer 85. Opening lost. First surviving text in § Բ.</p>
+                        <p>f. 278r. Prayer 86. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս խաւսք ընդ աստուծոյ ասացեալ բան</p>
+                        <p>f. 280v. Prayer 87. Վերստին յաւելուած նորին հսկողի առ նոյն աղերս մաղթանաց բանի ի խորոց սրտից խաւսք ընդ աստուծոյ</p>
+                     </note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_f_5-item2">
+                     <title xml:lang="en">Scribal notices and rubric invocations</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">The manuscript contains 43 identified scribal notices, of which 39 occur at or near the boundaries between prayers, three within individual prayers (ff. 27v, 98r and 234v), and one across the facing lower margins of ff. 58v–59r. In addition, two brief invocations occur in the prayer rubrics (ff. 5r and 273r). Four of the scribal notices are presented in normalised transcription in the following entries; the loci of the remaining notices are listed below.</note>
+                     <note type="contents-detail">
+                        <p>Loci of the remaining scribal notices and rubric invocations</p>
+                        <p>At or near prayer boundaries
+Ff. 9v, 16v, 22r, 36r, 37v, 39r, 53r, 62r, 68v, 81v, 86r, 106r, 109v, 112r, 113r, 115r, 120r, 152v, 160r, 188r, 197r, 200r, 204v, 207v, 216r, 223v, 228v, 245r, 248r, 251r, 255v, 261r, 264v, 273r, 278r and 280r.</p>
+                        <p>Within prayers
+Ff. 27v (Prayer 12 § Գ), 98r (after Prayer 34 § Բ) and 234v (before Prayer 75 § Է).</p>
+                        <p>Rubric invocations
+f. 5r «տեր Յիսուս ագնէ գրողի» and f. 273r «տեր յիսուս աւգնեայ».</p>
+                     </note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_f_5-item3">
+                     <locus from="58v" to="59r">ff. 58v–59r</locus>
+                     <title xml:lang="en">Injury and remembrance</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">A notice written across the facing lower margins, with one line on each folio, accompanies the end of Prayer 23 and the opening of Prayer 24. The unnamed speaker describes an injury to his fingers and asks to be remembered in Christ.</note>
+                     <colophon xml:lang="hy">ով ք(րիստո)սասէր քարն կտրել է զմատս ու հոգիս կու թաքչի յիշէ զիսիկ ի ք(րիստո)ս։</colophon>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_f_5-item4">
+                     <locus from="137r">f. 137r, lines 10b–18</locus>
+                     <title xml:lang="en">Copying notice</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">The notice follows Prayer 50 and occupies lines 10b–18 of f. 137r. <persName key="person_222">Petros</persName> records copying the manuscript at the <orgName key="org_6">hermitage of Tełeneac‘</orgName> within the bounds of <placeName key="place_15">Bjni</placeName>, with the assistance of <persName key="person_223">Brother Astuacatur</persName> and from an exemplar belonging to <persName key="person_224">Paulos</persName>. The rubric to Prayer 51 follows at the head of f. 137v.</note>
+                     <colophon xml:lang="hy">Աղերսեմ տառապեալ անձինս ողորմել զի յոյժ տառապանաւք եւ մարտիւ գրեցաւ · եւ բնաւին փութով ի <orgName key="org_6">յանապատին Թեղենեաց</orgName> ձեռամբ անարժան տարաշխարհոյ <persName key="person_222">Պետրոսի</persName> աւգնութեամբ <persName key="person_223">եղբաւր Ա(ստուա)ծատրոյ</persName> ի սահմանս <placeName key="place_15">Բջնոյ</placeName> · ի յաւրինակէ սրբոյ առնն Ա(ստուծո)յ <persName key="person_224">Պաւղոսի</persName>։</colophon>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_f_5-item5">
+                     <locus from="210v">f. 210v</locus>
+                     <locus from="219v">f. 219v</locus>
+                     <title xml:lang="en">Memorial notices</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">f. 210v: A memorial notice asks for remembrance of <persName key="person_226">Vahram</persName>, surnamed <persName key="person_226">Paulos</persName>, together with the scribe and the recipient of the manuscript.</note>
+                     <colophon xml:lang="hy" n="210v">Տ(է)ր Յ(իսու)ս Ք(րիստո)ս ողորմեա <persName key="person_226">Վահրմայ</persName> տղային · մականուն <persName key="person_226">Պաւղոսին</persName> որ ան ժամ հնձեցաւ յաշխարհիս · ընդ նմին գրողին եւ ստացողին · ամէն։</colophon>
+                     <note type="contents-detail">f. 219v: A memorial notice at the end of the folio, following Prayer 72, names <persName key="person_227">Petros</persName> as the recipient of the manuscript and commemorates <persName key="person_228">Paulos</persName>, described by the unnamed speaker as “my son”, who died at sea.</note>
+                     <colophon xml:lang="hy" n="219v">Տ(է)ր Յ(իսու)ս Ք(րիստո)ս Ա(ստուա)ծ իմ ողորմեա · <persName key="person_227">Պետրոսի</persName> · ստացողի սորա եւ <persName key="person_228">Պաւղոսի</persName> որդոյ իմոյ որ ի ծովու վախճանեցաւ։ Ընդ նմին եւ մեղաւոր գրողին եւ ընթերցողին · եւ քեզ փառք։</colophon>
                   </msItem>
                </msContents>
+
                <physDesc>
                   <objectDesc form="codex">
-                     <supportDesc material="cotton_paper">
-                        <extent>
-                           <dimensions type="leaf" unit="in">
-                              <height>6.75"</height>
-                              <width>5"</width>
+                     <supportDesc material="chart">
+                        <support>Brownish cotton paper.</support>
+                        <extent>281 folios<dimensions type="leaf" unit="in">
+                              <height>6.75</height>
+                              <width>5</width>
                            </dimensions>
+                           <note type="measurement-source">Leaves 6.75 × 5 in. Written area approximately 5.375 × 3.25 in (Baronian and Conybeare, 1918, col. 173).</note>
                         </extent>
+                        <collation>Textual breaks include ff. 9v–10r, 23v–24r, 66v–67r, 76v–77r, 110v–111r, 116v–117r, 167v–168r, 267v–268r and 277v–278r. Prayers 39 and 84 fall entirely within gaps. A quire mark ԻԵ stands in the lower margin of f. 216r.</collation>
+                        <condition>The paper shows staining and edge wear on ff. 165–168, with small tears and perforations in the outer margins of ff. 165–167. F. 216r has a folded upper inner corner and a small hole below it. Loss at the foot of f. 129 affects the text of Prayer 48 on both faces. Damage to the lower outer corner of f. 280r affects the last lines of the scribal notice. The opening text on f. [1r] and the numeral on f. 5r are rubbed. Rubrics or numerals are faint or abraded on ff. 10r, 95v, 97r, 104r and 137v. Trimming has cut into the marginal medallion on f. 59r, where the prayer numeral is also incomplete. The text starts within Prayer 1 and breaks off in Prayer 87 on f. 281v. </condition>
                      </supportDesc>
                      <layoutDesc>
-                        <layout columns="1">
-                           <dimensions type="line-height" unit="mm"/>
+                        <layout columns="1" writtenLines="17 25">One column of 17–25 lines per page.<dimensions type="written" unit="in" precision="low">
+                              <height>5.375</height>
+                              <width>3.25</width>
+                           </dimensions>
                         </layout>
                      </layoutDesc>
                   </objectDesc>
                   <handDesc>
-                     <handNote scope="major" script="bolorgir">Written in <ref target="https://armenian.bodleian.ox.ac.uk/about#bolorgir">Bolorgir</ref> script</handNote>
+                     <handNote scope="major" script="bolorgir">The main text is in bold, right-sloping bolorgir in dark ink, with recurring abbreviation strokes. Baronian and Conybeare describe the writing as distinct, bold and careless. They compare the archaic forms of զ, մ, չ, պ and ջ with those in British Museum MS. Orient. 2283 and with the writing of the <persName key="person_225">scribe Sargis</persName>. They also note a closely similar hand in a Vatican copy of <persName key="person_84">Grigor Narekac‘i</persName> (col. 173). Ductus and spacing vary within the text on f. 19v. The notice on f. 137r names <persName key="person_222">Petros</persName> as copyist and <persName key="person_223">Brother Astuacatur</persName> as his assistant.</handNote>
                   </handDesc>
+                  <decoDesc>
+                     <decoNote>Enlarged initials mark prayer openings and some internal divisions, including ff. 95v, 125r, 126v, 128v and 234v. Armenian chapter numerals are enclosed within circular or triangular frames. The marginal medallion on f. 59r is trimmed. Textual corrections occur on ff. 143r and 261v.</decoNote>
+                  </decoDesc>
+                  <bindingDesc>
+                     <p>Brown stamped leather binding</p>
+                  </bindingDesc>
                </physDesc>
+
                <history>
                   <origin>
-                     <origDate calendar="#Gregorian" notBefore="1200" notAfter="1300">13th cent.</origDate>
-                     
+                     <p>F. 137r locates the copying at the <origPlace><orgName key="org_6">hermitage of Tełeneac‘ (Թեղենեաց)</orgName>, within the bounds of <placeName key="place_15">Bjni</placeName></origPlace>. <persName key="person_222">Petros</persName>, an exile, copied the manuscript with the help of <persName key="person_223">Brother Astuacatur</persName>, using an exemplar belonging to <persName key="person_224">Paulos</persName>. F. 219v names a <persName key="person_227">Petros</persName> as the recipient.</p>
+                     <p>Baronian and Conybeare identify the unnamed speaker of the injury notice on ff. 58v–59r as the copyist and report that the <persName key="person_225">scribe Sargis</persName> and other members of the community occasionally helped with the copying after this injury. <persName key="person_225">Sargis</persName> is named in a separate notice on f. 62r.</p>
+                     <p>None of the notices examined provides a date of copying. Baronian and Conybeare assigned the volume to the thirteenth century, while their discussion allows a <origDate calendar="#Gregorian" notBefore="1201" notAfter="1400" cert="low">thirteenth- or fourteenth-century date</origDate> by comparison with MS. Orient. 2283, copied at the same hermitage in 1295 (col. 173).</p>
                   </origin>
+                  <acquisition when="1892">The Bodleian bought MS. Arm. f. 5 from F. C. Conybeare in 1892 (Baronian and Conybeare, 1918, Index of Shelfmarks, p. vii).</acquisition>
                </history>
+
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>Manuscript description based on: Baronian, Sukias, Rev.; Conybeare, F. C. (Frederick Cornwallis); Catalogue of the Armenian manuscripts in the Bodleian Library; Oxford, at the Clarendon Press 1918</source>
+                        <source>Description revised by Lewis Read. The earlier description is Baronian and Conybeare (1918), Catalogue of the Armenian Manuscripts in the Bodleian Library, no. 77, col. 173.</source>
                      </recordHist>
                      <availability status="restricted">
-                        <p>Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact <ref target="http://www.bodleian.ox.ac.uk/services/admissions/">Bodleian Admissions</ref>). </p>
+                        <p>
+                           In order to protect and preserve this artefact, access to it is restricted, and readers are asked to work from reproductions and published descriptions as far as possible. If you require access to the original, please submit your request through the Bodleian Archives and Manuscript Request service. When your request is received, you will be asked to provide further information outlining the subject of your research, the importance of this item to that research, and the resources you have already consulted. Your application will then be considered by our curatorial staff. Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact Bodleian Admissions).
+                        </p>
                      </availability>
                   </adminInfo>
-               <surrogates><bibl type="digital-facsimile" subtype="partial"><ref target="https://digital.bodleian.ox.ac.uk/objects/e5a229be-296b-4d29-a12f-bd4dc2b7e20e/"><title>Digital Bodleian</title></ref> <note>(single sample image)</note></bibl></surrogates></additional>
+                  <!--Add a <surrogates> entry when the verified Digital Bodleian facsimile URL is available.-->
+               </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
-      <encodingDesc>
-         <classDecl>
-            <taxonomy xml:id="LCSH">
-               <bibl>
-                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
-               </bibl>
-            </taxonomy>
-            <taxonomy xml:id="local_class">
-               <category xml:id="commentary">
-                  <catDesc>Commentary</catDesc>
-               </category>
-               <category xml:id="supercommentary">
-                  <catDesc>Supercommentary</catDesc>
-               </category>
-               <category xml:id="indices">
-                  <catDesc>Indices</catDesc>
-               </category>
-               <category xml:id="translation">
-                  <catDesc>Translation</catDesc>
-               </category>
-               <category xml:id="multipleWorks">
-                  <catDesc>multipleWorks</catDesc>
-               </category>
-               <category xml:id="abridgement">
-                  <catDesc>Abridgement</catDesc>
-               </category>
-               <category xml:id="supplement">
-                  <catDesc>Supplement</catDesc>
-               </category>
-               <category xml:id="papers">
-                  <catDesc>Papers</catDesc>
-               </category>
-               <category xml:id="documents">
-                  <catDesc>Documents</catDesc>
-               </category>
-               <category xml:id="extract">
-                  <catDesc>Extract</catDesc>
-               </category>
-               <category xml:id="gloss">
-                  <catDesc>Gloss</catDesc>
-               </category>
-               <category xml:id="selection">
-                  <catDesc>Selection</catDesc>
-               </category>
-               <category xml:id="diagrams">
-                  <catDesc>Diagrams</catDesc>
-               </category>
-               <category xml:id="notes">
-                  <catDesc>Notes</catDesc>
-               </category>
-               <category xml:id="letters">
-                  <catDesc>Letters</catDesc>
-               </category>
-               <category xml:id="versification">
-                  <catDesc>Versification</catDesc>
-               </category>
-            </taxonomy>
-         </classDecl>
-      </encodingDesc>
-      <profileDesc>
-         <textClass>
-            <keywords scheme="#LCSH">
-               <list>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/names/n81027872" key="subject_n81027872">Grigor, Narekatsʻi, Saint, 951-1003</term>
-                  </item>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/names/n81027871" key="subject_n81027871">Grigor, Narekatsʻi, Saint, 951-1003. Matean oghbergutʻean</term>
-                  </item>
-               </list>
-            </keywords>
-         </textClass>
-      </profileDesc>
       <revisionDesc>
-         <change when="2017-07-26">
-            <persName>James Cummings</persName> Up-converted the markup using <ref target="https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl">https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl</ref>
-         </change>
-         <change when="2012-06-14">
-            <persName>Robin Meyer</persName>
-         </change>
+         <change when="2026-12-10">
+            <persName>Lewis Read</persName>Record complete</change>
       </revisionDesc>
    </teiHeader>
-   <facsimile>
-      <graphic url="cat_pdf/p173.pdf"/>
-   </facsimile>
    <text>
       <body>
-         <p><!--Body paragraph provided for validation and future transcription--></p>
+         <p>
+            <!--Body paragraph provided for validation and future transcription-->
+         </p>
       </body>
    </text>
 </TEI>
+
