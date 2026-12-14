@@ -102,10 +102,20 @@
                     <!-- ../collections/armenian/MS_Arm_e_2.xml#MS_Arm_e_2%2Ditem1 -->
                 </person>
 
-                <person xml:id="person_21">
-                    <persName type="display">Ioannes Vardapet Ezenkatzi</persName>
-                    <!-- ../collections/armenian/MS_Arm_e_2.xml#MS_Arm_e_2%2Ditem7 -->
-                </person>
+<person xml:id="person_21">
+   <persName type="display">Yovhannēs Erznkac‘i (Pluz)</persName>
+   <persName type="variant">Ioannes Vardapet Ezenkatzi</persName>
+   <persName type="variant" xml:lang="hy">Յովհաննէս Երզնկացի Պլուզ</persName>
+   <note>For the identification of the author of the poem in MS. Arm. e. 2, f. 221, see Michael E. Stone, “A Poem by Yovhannēs Erznkac‘i Pluz: Armenian Text and English Translation”, Journal of the Society for Armenian Studies 23 (2014), pp. 159–170.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q16388668"><title>Wikidata</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/128767766"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_e_2.xml#MS_Arm_e_2%2Ditem7 -->
+   <!-- ../collections/armenian/MS_Arm_f_1.xml#MS_Arm_f_1%2Ditem3 -->
+</person>
 
                 <person xml:id="person_22">
                     <persName type="display">The Catholicos Zakaria</persName>
@@ -113,80 +123,87 @@
                     <!-- ../collections/armenian/MS_Arm_e_2.xml#MS_Arm_e_2%2Ditem9 -->
                 </person>
 
-                <person xml:id="person_23">
-                    <persName type="display">Nersēs, Shnorhali, Saint, 1102 - 1173</persName>
-                    <persName type="variant">Nersēs, Shnorhali, Saint, 1102-1173</persName>
-                    <persName type="variant">Shnorhali, Nersēs, 1102 - 1173</persName>
-                    <persName type="variant">Šnorhali, Nersēs</persName>
-                    <persName type="variant">Ներսէս Շնորհալի</persName>
-                    <persName type="variant">Nerses IV the Gracious</persName>
-                    <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem2 -->
-                    <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem3 -->
-                    <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem4 -->
-                    <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem5 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem12 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem13 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem14 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem15 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem17 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem18 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem19 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem2 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem20 -->
-                    <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem9 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem10 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem11 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem12 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem13 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem14 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem2 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem3 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem4 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem5 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem6 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem7 -->
-                    <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem8 -->
-                    <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem10 -->
-                    <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem2 -->
-                    <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem3 -->
-                    <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem4 -->
-                    <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem2 -->
-                    <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem3 -->
-                    <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem4 -->
-                    <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem7 -->
-                    <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem8 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem102 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem135 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem136 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem14 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem147 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem152 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem157 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem158 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem188 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem24 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem56 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem58 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem80 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem94 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem96 -->
-                    <!-- ../collections/armenian/MS_Arm_f_10.xml#MS_Arm_f_10%2Ditem12 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem10 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem2 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem3 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem5 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem6 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem7 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem8 -->
-                    <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem9 -->
-                    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem15 -->
-                    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem21 -->
-                    <!-- ../collections/armenian/MS_Laud_Or_21.xml#MS_Laud_Or_21%2Ditem1 -->
-                </person>
+<person xml:id="person_23">
+   <persName type="display">Nersēs, Shnorhali, Saint, 1102 - 1173</persName>
+   <persName type="variant">Nersēs, Shnorhali, Saint, 1102-1173</persName>
+   <persName type="variant">Shnorhali, Nersēs, 1102 - 1173</persName>
+   <persName type="variant">Šnorhali, Nersēs</persName>
+   <persName type="variant">Ներսէս Շնորհալի</persName>
+   <persName type="variant">Nerses IV the Gracious</persName>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q969686"><title>Wikidata</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/100224156"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem1 -->
+   <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem3 -->
+   <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem4 -->
+   <!-- ../collections/armenian/MS_Marsh_17.xml#MS_Marsh_17%2Ditem5 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem12 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem13 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem14 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem15 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem17 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem18 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem19 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem20 -->
+   <!-- ../collections/armenian/MS_Marsh_467.xml#MS_Marsh_467%2Ditem9 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem1 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem10 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem11 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem12 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem13 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem14 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem3 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem4 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem5 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem6 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem7 -->
+   <!-- ../collections/armenian/MS_Marsh_85.xml#MS_Marsh_85%2Ditem8 -->
+   <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem10 -->
+   <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem3 -->
+   <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem4 -->
+   <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem1 -->
+   <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem3 -->
+   <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem4 -->
+   <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem7 -->
+   <!-- ../collections/armenian/MS_Arm_e_15.xml#MS_Arm_e_15%2Ditem8 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem102 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem135 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem136 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem14 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem147 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem152 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem157 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem158 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem188 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem24 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem56 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem58 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem80 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem94 -->
+   <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem96 -->
+   <!-- ../collections/armenian/MS_Arm_f_10.xml#MS_Arm_f_10%2Ditem12 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem1 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem10 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem3 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem5 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem6 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem7 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem8 -->
+   <!-- ../collections/armenian/MS_Arm_f_24.xml#MS_Arm_f_24%2Ditem9 -->
+   <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem15 -->
+   <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem21 -->
+   <!-- ../collections/armenian/MS_Laud_Or_21.xml#MS_Laud_Or_21%2Ditem1 -->
+   <!-- ../collections/armenian/MS_Arm_f_1.xml#MS_Arm_f_1%2Ditem2 -->
+</person>
 
                 <person xml:id="person_24">
                     <persName type="display">Matthew Vardapet</persName>
@@ -1759,6 +1776,26 @@
    <persName type="variant" xml:lang="hy">Պաւղոսի</persName>
    <note>The unnamed speaker of the memorial notice on f. 219v describes him as his son and records that he died at sea. His possible identity with Vahram, surnamed Paulos, remains unresolved.</note>
    <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem5 -->
+</person>
+
+<person xml:id="person_229">
+   <persName type="display">Sargis, copyist of MS. Arm. f. 1</persName>
+   <persName type="variant" xml:lang="hy">Սարգիս</persName>
+   <note>Named as the copyist in the remembrance notice on f. 88r of MS. Arm. f. 1.</note>
+   <!-- ../collections/armenian/MS_Arm_f_1.xml#MS_Arm_f_1%2Ditem4 -->
+</person>
+
+<person xml:id="person_230">
+   <persName type="display">Kirakos Erznkac‘i</persName>
+   <persName type="variant" xml:lang="hy">Կիրակոս Երզնկացի</persName>
+   <note>Author of the blessing for the second day of the Assumption beginning «Արեւելք գերարփին եւ աւթարան լուսածին», copied on ff. 342v–347r of MS. Arm. f. 1.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q16385813"><title>Wikidata</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/1147227721"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_f_1.xml#MS_Arm_f_1%2Ditem3 -->
 </person>
                 
             <person xml:id="person_9963139">
