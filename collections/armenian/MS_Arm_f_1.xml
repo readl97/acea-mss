@@ -1,17 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_69">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>OXFORD ARMENIAN MANUSCRIPTS CATALOGUE ONLINE</title>
-            <funder>JISC-??-</funder>
-            <principal>Gillian Evison</principal>
+            <title>MS. Arm. f. 1</title>
+            <funder>[Agreed Bodleian funding statement still to be supplied]</funder>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>Sukias Baronian</persName>
+            </respStmt>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>F. C. Conybeare</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Cataloguer</resp>
+               <resp when="2026">Encoding</resp>
+               <persName>Lewis Read</persName>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Bodleian Library</publisher>
-            <date calendar="#Gregorian">[Date when first made available]</date>
+            <date calendar="#Gregorian">[Date of first online publication to be confirmed]</date>
             <pubPlace>
                <address>
                   <addrLine>Department of Special Collections</addrLine>
@@ -20,16 +32,18 @@
                   <settlement>Oxford</settlement>
                   <postCode>OX1 3BG</postCode>
                   <addrLine>
-                     <ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian Library</ref>
+                     <ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian
+                        Library</ref>
                   </addrLine>
                   <addrLine>
                      <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
                   </addrLine>
                </address>
             </pubPlace>
-            <idno>OCIMCO</idno>
             <idno type="msID">MS_Arm_f_1</idno>
-            <idno type="catalogue">Armenian</idno>
+            <idno type="catalogue">
+               Armenian
+            </idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc xml:id="MS_Arm_f_1" xml:lang="en">
@@ -40,146 +54,158 @@
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
                   <collection type="main">MSS. Arm. f.</collection>
-                  <idno type="shelfmark">MS. Arm. f. 1</idno><idno type="ieArk">ark:29072/x0v405s8906x</idno><idno type="crArk">ark:29072/x0v118rd06w1</idno>
+                  <idno type="shelfmark">MS. Arm. f. 1</idno>
+                  <idno type="ieArk">ark:29072/x0v405s8906x</idno>
+                  <idno type="crArk">ark:29072/x0v118rd06w1</idno>
                </msIdentifier>
+
                <msContents>
-                  <summary>Hymnbook, 14th cent.</summary>
-                  <textLang mainLang="hy">Armenian</textLang>
-                  <msItem><listBibl><bibl><ref target="https://archive.org/details/catalogueofarmen00bodl/page/n21/mode/2up?view=theater">Baronian and Conybeare, Catalogue of the Armenian manuscripts in the
-                     Bodleian Library, no. 23, pp. 20-21.</ref></bibl></listBibl></msItem>
+                  <summary>
+                     <p>A <title key="work_370">Šaraknoc‘</title> containing hymns for the canonical hours and other services. The main sequence is arranged first by feast and then by subject. It opens partway through the Հարց for the Vigil of the Theophany (f. 1r) and closes with the Great Resurrection Blessing in mode ԴԿ (f. 328v). The canons for the sixth and seventh days of Pentecost are copied in a later hand on ff. 175r–178v.</p>
+                     <p>Two groups of supplements follow. The first, in the main copyist’s hand (ff. 328v–335v), opens with the Canon of the Holy Innocents and includes hymns for saints and the departed, as well as the vesting and censing hymns of the Divine Liturgy. The second, in later writing (ff. 336r–361v), includes hymns for St Gregory the Illuminator and the Assumption, chants for the Sunrise Office, and hymns for the departed. It also contains a second copy of the Canon of St James of Nisibis (ff. 349v–352r), which occurs in the main sequence on ff. 25v–28r.</p>
+                  </summary>
+                  <msItem xml:id="MS_Arm_f_1-item1">
+                     <locus from="1r" to="328v">ff. 1r–328v</locus>
+                     <title xml:lang="en" key="work_370">Šaraknoc‘ (Շարակնոց), main sequence</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">Hymns for the canonical hours and other services, arranged first by feast and then by subject. The surviving text begins partway through the third strophe of the Հարց in mode ԴՁ for the Vigil of the Theophany (f. 1r). The first surviving rubric introduces the canon for the first day of the Theophany (f. 2r), whose opening hymn is «Խորհուրդ մեծ եւ սքանչելի …». The canons for the sixth and seventh days of Pentecost (ff. 175r–178v) are copied in a later hand within the main sequence. The closing folios (ff. 325r–328v) preserve the latter part of the Great Resurrection Blessing in mode ԴՁ and the setting in mode ԴԿ. The latter ends on f. 328v, where the Canon of the Holy Innocents opens the first supplement.</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_f_1-item2">
+                     <locus from="328v" to="335v">ff. 328v–335v</locus>
+                     <title xml:lang="en">Supplements in the original copyist’s hand</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">ff. 328v–330r: Canon of the Holy Innocents of Bethlehem, «Կանովն սրբոց մանկանցն Բեթղեհեմի».</note>
+                     <note type="contents-detail">ff. 330r–332r: Alphabetic hymn for the departed by <persName key="person_23">Nersēs</persName>, Catholicos of the Armenians, «Աստուած անեղ անժամանակ հայր …». A lacuna interrupts the hymn between ff. 330v and 331r.</note>
+                     <note type="contents-detail">ff. 332r–332v: Hymn of St Nicholas the Patriarch, Մանկունք in mode ԴԿ, «Հիացան անմարմինքն տեսանելով …».</note>
+                     <note type="contents-detail">f. 332v: Hymn of Cyril, as named in the abbreviated rubric</note>
+                     <note type="contents-detail">ff. 332v–333v: Hymn of St Sargis, «Ամենաս(ուր)բ Երրորդութե(ան) ընտրեալ ծառայ …».</note>
+                     <note type="contents-detail">ff. 333v–334v: Vesting hymn of the Divine Liturgy, «Խորհուրդ խորին անհաս անսկիզբն …».</note>
+                     <note type="contents-detail">f. 334v: Censing hymn of the Divine Liturgy, «Յայս արկ նուիրանաց …». The text breaks off in the second stanza.</note>
+                     <note type="contents-detail">ff. 335r–335v: Hymn of the Seven Herb-eaters, «Եօթանց խոտաճարակացն». The surviving text begins within the stanza on Anthony and Cronides and continues to the end of the hymn.</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_f_1-item3">
+                     <locus from="336r" to="361v">ff. 336r–361v</locus>
+                     <title xml:lang="en">Supplements in later writing</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">ff. 336r–340v: Alphabetic hymn for St Gregory the Illuminator’s Entry into the Pit, «Այսաւր զուարճացեալ ցընծայ եկեղեցի …», attributed to <persName key="person_21">Yovhannēs Erznkac‘i</persName>.</note>
+                     <note type="contents-detail">ff. 340v–342v: Blessing for the Discovery of St Gregory’s Relics, in mode ԳԿ, «Լերինք ամենայն այսաւր ցնծացէք …», attributed to <persName key="person_21">Yovhannēs Erznkac‘i</persName>.</note>
+                     <note type="contents-detail">ff. 342v–347r: Blessing for the second day of the Assumption, in mode ԴԿ, «Արեւելք գերարփին եւ աւթարան լուսածին …», by <persName key="person_230">Kirakos Erznkac‘i</persName>. Two further strophes follow the close of the acrostic on f. 346v.</note>
+                     <note type="contents-detail">ff. 347r–348v: Night Office hymn for the departed, «Արարիչ եւ մարդասէր անոխակալ …».</note>
+                     <note type="contents-detail">ff. 348v–349v: Night Office lament for the departed, «Ես ասացի վերանալ յինէն …», concluding with a Marian prayer.</note>
+                     <note type="contents-detail">ff. 349v–352r: Second copy of the Canon of St James of Nisibis, «Յաղթող եւ ս(ուր)բ հայրապետ …». The first copy is on ff. 25v–28r. Both copies have the same seven hymn openings in the same order and close with «… միշտ անշարժ պահել յաւիտեան». Both preserve the subdivision «Զտ(է)ր աւրհնեցէք …» within the Հարց (ff. 26v and 350v) and the strophe on the saint’s relics within the Մանկունք (ff. 27v and 351v). In the latter hymn, the second copy skips from the first occurrence of «տիեզերաց» to the words following its second occurrence, probably through an eye-skip.</note>
+                     <note type="contents-detail">
+                        <p>ff. 352r–353v: Four chants for the Sunrise Office</p>
+                        <p>ff. 352r–352v: «Յարեւելից մինչեւ ի մուտս …»</p>
+                        <p>ff. 352v–353r: «Ճգնաւորք Աստուծոյ եւ ժառանգորդք …»</p>
+                        <p>ff. 353r–353v: «Լոյս արարիչ լուսոյ …»</p>
+                        <p>f. 353v: «Ճանապարհ եւ ճշմարտութիւն …»</p>
+                     </note>
+                     <note type="contents-detail">
+                        <p>ff. 354r–358v: Thirteen hymns for All the Departed</p>
+                        <p>f. 354r: «Սարսափելի որոտմամբ եւ ահագին զօրութեամբ …»</p>
+                        <p>ff. 354r–354v: «Արարչագործ [Աստուած], որ յոչէն …»</p>
+                        <p>f. 354v: «Արեգակն արդարութեան …»</p>
+                        <p>f. 355r: «Որ ի Հաւրէ առաքեցար …»</p>
+                        <p>ff. 355r–355v: «Եւ ասացի Տէր ողորմեա հոգւոյ իմոյ …»</p>
+                        <p>f. 355v: «Հայեցայ ի բարձունս …»</p>
+                        <p>f. 356r: «Զահաւոր քո գալստեանն …»</p>
+                        <p>f. 356r: «Հայր անսկիզբն արարիչ յաւիտենից …»</p>
+                        <p>f. 356v: «Ժողովեալքս ի տաճար փառաց սրբութեանդ …»</p>
+                        <p>ff. 356v–357r: «Անսկիզբն Աստուած, սկիզբն արարչութեան …»</p>
+                        <p>ff. 357r–357v: «Բազմերամք վեհագունիցն …»</p>
+                        <p>ff. 357v–358r: «Մեծ եւ ահեղ [է] աւրն դատաստանին քո …»</p>
+                        <p>ff. 358r–358v: «Ի հանդերձեալ նորոգմանն …»</p>
+                     </note>
+                     <note type="contents-detail">ff. 358v–359v: Համբարձի for the Twelve Apostles, in mode ԱԿ, «Ի յանսահման ծովէն …».</note>
+                     <note type="contents-detail">f. 360r: Մանկունք for SS Minas, Hermogenes and Grabos, «Զյիշատակ վկայիցն …».</note>
+                     <note type="contents-detail">f. 360r: Magnificat for the Presentation of the Virgin, «Ով գերահրաշ ծաղիկ բուրեալ յեդեմայ …».</note>
+                     <note type="contents-detail">ff. 360r–360v: First hymn for St Stephen of Ulna, in mode ԴՁ, «Ցնծայ այսաւր ս(ուր)բ եկեղեցի …».</note>
+                     <note type="contents-detail">ff. 360v–361r: Second hymn for St Stephen of Ulna, «Մարտիրոս եւ վկայ Քրիստոսի …».</note>
+                     <note type="contents-detail">ff. 361r–361v: Blessing of chrism, in mode ԴՁ, «Որ յառաջագոյն յաւրէնս յաւրինակ …». The end is abraded.</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_f_1-item4">
+                     <locus from="32r">f. 32r</locus>
+                     <locus from="88r">f. 88r</locus>
+                     <locus from="115v">f. 115v</locus>
+                     <locus from="192r">f. 192r</locus>
+                     <locus from="195r">f. 195r</locus>
+                     <locus from="269v">f. 269v</locus>
+                     <locus from="292">f. 292</locus>
+                     <title xml:lang="en">Scribal notices</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">The notice on f. 88r requests remembrance of <persName key="person_229">Sargis</persName> as the copyist.</note>
+                     <colophon xml:lang="hy" n="88r"><persName key="person_229">ԶՍարգիս</persName> ծրողս յիշեայ եւ ա(ստուա)ծ զքեզ յիշէ․ ամէն։</colophon>
+                  </msItem>
                </msContents>
+
                <physDesc>
                   <objectDesc form="codex">
-                     <supportDesc material="cotton_paper">
-                        <extent>
-                           <dimensions type="leaf" unit="in">
-                              <height>5"</height>
-                              <width>3.5"</width>
+                     <supportDesc material="chart">
+                        <support>Oriental glazed cotton paper.</support>
+                        <extent>361 folios, preceded and followed by two blank leaves.<dimensions type="leaf" unit="in">
+                              <height>5</height>
+                              <width>3.5</width>
                            </dimensions>
                         </extent>
+                        <collation>The manuscript is defective at the beginning. F. 1r opens mid-strophe in the Հարց for the Vigil of Theophany. Baronian and Conybeare (1918, no. 23, cols. 20–21) record the loss of quire I and the first leaf of quire II, two leaves after each of ff. 10, 20, 36, 40, 330 and 333, and one after each of ff. 312, 321 and 325. At ff. 10v–11r, the text passes from the Հարց of the fifth day of Theophany to the second Օրհնութիւն of the sixth day, resuming mid-word at ծագումն. At ff. 325v–326r, the Great Resurrection Blessing in ԴՁ breaks in the second stanza of its fifth series and resumes at the opening of the tenth, «Տէր զլուր քո լուայ». At ff. 330v–331r, <persName key="person_23">Nersēs</persName>’ alphabetic hymn for the departed breaks in the stanza for Զ and resumes within Չ. The vesting hymn runs continuously across ff. 333v–334r, with the word զԱդամ divided across the turn. The break occurs at the following turn, ff. 334v–335r, where the censing hymn breaks off mid-stanza and f. 335r opens within the hymn for the Seven Herb-eaters. The leaves generally show worn margins and localised tears and edge losses, for example at the fore-edge and foot of f. 335.</collation>
+                        <condition>The paper shows uneven browning, staining and wear, with rounded corners, small tears and local losses at the edges. F. 11r is markedly darkened at the lower outer corner, and f. 335 has losses at the fore-edge and foot. On f. 333r, a brown stain extends into the writing. A translucent strip crosses the written area on f. 342v, and staining and abrasion obscure traces of writing below the hymn text on f. 355v. F. 361 is mounted within a lighter paper surround and has two small holes in the written area. Heavy staining and abrasion on f. 361v make parts of the final hymn and the later writing below it difficult to read.</condition>
                      </supportDesc>
                      <layoutDesc>
-                        <layout columns="1">
-                           <dimensions type="line-height" unit="mm"/>
+                        <layout writtenLines="20 21">20 or 21 lines per page.<dimensions type="written" unit="in">
+                              <height>3.625</height>
+                              <width>2.375</width>
+                           </dimensions>
                         </layout>
                      </layoutDesc>
                   </objectDesc>
                   <handDesc>
-                     <handNote scope="major" script="bolorgir">Written in <ref target="https://armenian.bodleian.ox.ac.uk/about#bolorgir">Bolorgir</ref> script</handNote>
+                     <handNote script="bolorgir">The main text is written in compact fourteenth-century bolorgir with khaz notation. A short notice on f. 88r names the copyist, <persName key="person_229">Sargis</persName>. His hand continues into the first set of supplements, ff. 328v–335v. The close spacing and the looped թ in the abbreviation for -ութիւն are consistent across the transition on f. 328v. The canons for the sixth and seventh days of Pentecost, ff. 175r–178v, are in later writing. A freer bolorgir with longer finishing strokes and deeper descenders begins at f. 336r. These differences are visible in the two copies of the same passage from the canon of St James of Nisibis on ff. 26v and 350v. Within the later supplements, the writing on ff. 356r–359v is more compact and resembles that on f. 175r. A freer ductus is visible again from f. 360r. The number of later copyists remains uncertain.</handNote>
                   </handDesc>
+                  <decoDesc>
+                     <decoNote>Red rubrics and smaller red initials mark divisions in the hymn text. Selected canon and hymn openings have enlarged initials drawn in dark ink and shaded in red. Examples include the banded Ա on f. 10r, the curling Յ on ff. 28r and 326r, and the interlaced initial on f. 330r. Outer-margin ornaments often frame the letters indicating the musical mode. Rosettes enclose these letters on ff. 3v and 10r, while foliate designs surround them on ff. 2r, 6r, 28r and 326r. At the opening of the Canon of the Holy Innocents on f. 328v, a large initial with paired uprights and a tapering foliate flourish is accompanied by a crested bird in the margin. A brown foliate ornament appears beside a red initial on f. 342v in the later supplements. Part of a framed foliate panel on f. 116r is visible in the photograph of the facing f. 115v.</decoNote>
+                  </decoDesc>
+                  <bindingDesc>
+                     <p>Oriental binding with traces of a flap. Formerly fastened with two thongs and two studs.</p>
+                  </bindingDesc>
                </physDesc>
+
                <history>
-                  <origin>
-                     <origDate calendar="#Gregorian" notBefore="1300" notAfter="1400">14th cent.</origDate>
-                     
-                  </origin>
-                  <acquisition>This MS. was bought from Mr. Joseph Bayan on Nov. 13, 1882.</acquisition>
+                  <origin>Baronian and Conybeare date the manuscript to the <origDate calendar="#Gregorian" notBefore="1301" notAfter="1400">fourteenth century</origDate>. A short notice on f. 88r names <persName key="person_229">Sargis</persName> as the copyist. The place of copying remains unknown.</origin>
+                  <provenance>The manuscript’s earlier ownership remains unknown. Bodleian stamps are visible in the lower margins of ff. 1r, 330r and 361v. F. 1r also bears a pencilled Bodleian pressmark.</provenance>
+                  <acquisition when="1882-11-13">The Bodleian Library purchased the manuscript from Joseph Bayan on 13 November 1882.</acquisition>
                </history>
+
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>Manuscript description based on: Baronian, Sukias, Rev.; Conybeare, F. C. (Frederick Cornwallis); Catalogue of the Armenian manuscripts in the Bodleian Library; Oxford, at the Clarendon Press 1918</source>
+                        <source>Description revised by Lewis Read. The earlier description is Baronian and Conybeare (1918), Catalogue of the Armenian Manuscripts in the Bodleian Library, no. 23, cols. 20–21.</source>
                      </recordHist>
                      <availability status="restricted">
-                        <p>Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact <ref target="http://www.bodleian.ox.ac.uk/services/admissions/">Bodleian Admissions</ref>). </p>
+                        <p>
+                           In order to protect and preserve this artefact, access to it is restricted, and readers are asked to work from reproductions and published descriptions as far as possible. If you require access to the original, please submit your request through the Bodleian Archives and Manuscript Request service. When your request is received, you will be asked to provide further information outlining the subject of your research, the importance of this item to that research, and the resources you have already consulted. Your application will then be considered by our curatorial staff. Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact Bodleian Admissions).
+                        </p>
                      </availability>
                   </adminInfo>
-               <surrogates><bibl type="digital-facsimile" subtype="partial"><ref target="https://digital.bodleian.ox.ac.uk/objects/475d91df-b93d-42dd-b8a6-9a1a3829e03d/"><title>Digital Bodleian</title></ref> <note>(single sample image)</note></bibl></surrogates></additional>
+                  <!--Add a <surrogates> entry when the verified Digital Bodleian facsimile URL is available.-->
+               </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
-      <encodingDesc>
-         <classDecl>
-            <taxonomy xml:id="LCSH">
-               <bibl>
-                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
-               </bibl>
-            </taxonomy>
-            <taxonomy xml:id="local_class">
-               <category xml:id="commentary">
-                  <catDesc>Commentary</catDesc>
-               </category>
-               <category xml:id="supercommentary">
-                  <catDesc>Supercommentary</catDesc>
-               </category>
-               <category xml:id="indices">
-                  <catDesc>Indices</catDesc>
-               </category>
-               <category xml:id="translation">
-                  <catDesc>Translation</catDesc>
-               </category>
-               <category xml:id="multipleWorks">
-                  <catDesc>multipleWorks</catDesc>
-               </category>
-               <category xml:id="abridgement">
-                  <catDesc>Abridgement</catDesc>
-               </category>
-               <category xml:id="supplement">
-                  <catDesc>Supplement</catDesc>
-               </category>
-               <category xml:id="papers">
-                  <catDesc>Papers</catDesc>
-               </category>
-               <category xml:id="documents">
-                  <catDesc>Documents</catDesc>
-               </category>
-               <category xml:id="extract">
-                  <catDesc>Extract</catDesc>
-               </category>
-               <category xml:id="gloss">
-                  <catDesc>Gloss</catDesc>
-               </category>
-               <category xml:id="selection">
-                  <catDesc>Selection</catDesc>
-               </category>
-               <category xml:id="diagrams">
-                  <catDesc>Diagrams</catDesc>
-               </category>
-               <category xml:id="notes">
-                  <catDesc>Notes</catDesc>
-               </category>
-               <category xml:id="letters">
-                  <catDesc>Letters</catDesc>
-               </category>
-               <category xml:id="versification">
-                  <catDesc>Versification</catDesc>
-               </category>
-            </taxonomy>
-         </classDecl>
-      </encodingDesc>
-      <profileDesc>
-         <textClass>
-            <keywords scheme="#LCSH">
-               <list>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/sh85021126#concept" key="subject_sh85021126">Catholic Church--Hymns"</term>
-                  </item>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/sh2002011417#concept" key="subject_sh2002011417">Liturgy</term>
-                  </item>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/names/n79045845" key="subject_n79045845">Catholic Church. Liturgy and ritual. Sharaknots`</term>
-                  </item>
-               </list>
-            </keywords>
-         </textClass>
-      </profileDesc>
       <revisionDesc>
-         <change when="2017-07-26">
-            <persName>James Cummings</persName> Up-converted the markup using <ref target="https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl">https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl</ref>
-         </change>
-         <change when="2012-01-23">
-            <persName>Robin Meyer</persName>
-         </change>
+         <change when="2026-12-14">
+            <persName>Lewis Read</persName>Record complete</change>
       </revisionDesc>
    </teiHeader>
-   <facsimile>
-      <graphic url="cat_pdf/19.pdf"/>
-      <graphic url="cat_pdf/21.pdf"/>
-   </facsimile>
    <text>
       <body>
-         <p><!--Body paragraph provided for validation and future transcription--></p>
+         <p>
+            <!--Body paragraph provided for validation and future transcription-->
+         </p>
       </body>
    </text>
 </TEI>
+
+           
