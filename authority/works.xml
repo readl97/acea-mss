@@ -1829,11 +1829,13 @@
                    <!-- ../collections/armenian/MS_Arm_b_2.xml#MS_Arm_b_2%2Ditem1 -->
                 </bibl>
 
-                <bibl xml:id="work_370">
-                   <title type="uniform">Šaraknoc‘ (Armenian Hymnal)</title>
-                   <!-- ../collections/armenian/MS_Arm_b_2.xml#MS_Arm_b_2%2Ditem2 -->
-                   <!-- ../collections/armenian/MS_Arm_b_2.xml#MS_Arm_b_2%2Ditem3 -->
-                </bibl>
+<bibl xml:id="work_370">
+   <title type="uniform">Šaraknoc‘ (Armenian Hymnal)</title>
+   <title type="variant" xml:lang="hy">Շարակնոց</title>
+   <!-- ../collections/armenian/MS_Arm_b_2.xml#MS_Arm_b_2%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Arm_b_2.xml#MS_Arm_b_2%2Ditem3 -->
+   <!-- ../collections/armenian/MS_Arm_f_1.xml#MS_Arm_f_1%2Ditem1 -->
+</bibl>
 
                 <bibl xml:id="work_371">
                     <title type="uniform">Portions (of a few lines each) of the Burial of a Priest,
