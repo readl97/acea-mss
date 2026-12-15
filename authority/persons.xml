@@ -479,11 +479,17 @@
                     <!-- ../collections/armenian/MS_Arm_e_37.xml#MS_Arm_e_37%2Ditem2 -->
                 </person>
 
-                <person xml:id="person_80">
-                    <persName type="display">Grigor of Aghthamar</persName>
-                    <persName type="variant">Գրիգորիս Աղթամարցի</persName>
-                    <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem1 -->
-                </person>
+<person xml:id="person_80">
+   <persName type="display">Grigor, monk and scribe of MS. Arm. e. 1</persName>
+   <persName type="variant">Grigor of Aghthamar</persName>
+   <persName type="variant" xml:lang="hy">Գրիգոր</persName>
+   <persName type="variant" xml:lang="hy">Գրիգոր աբեղա</persName>
+   <note>Son of Sargis and Xalim. He completed MS. Arm. e. 1 at the Church of the Holy Cross on Ałt‘amar in 1497.</note>
+   <note type="bibliography">
+      <bibl><ref target="https://armenianart.org/books/L.Tumanyan.pdf#page=124">Lusine Tumanyan, Վանա լճի կղզիների վանքերի գրչության կենտրոնները (Yerevan, 2019), pp. 123 and 316, no. 113.</ref></bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem4 -->
+</person>
 
                 <person xml:id="person_82">
                     <persName type="display">Frik, b. ca. 1236</persName>
@@ -1197,16 +1203,9 @@
    <persName type="variant">Eusebius</persName>
    <note type="links">
       <list type="links">
-         <item>
-            <ref target="https://www.wikidata.org/wiki/Q142999">
-               <title>Wikidata</title>
-            </ref>
-         </item>
-         <item>
-            <ref target="https://viaf.org/viaf/4929593">
-               <title>VIAF</title>
-            </ref>
-         </item>
+         <item><ref target="https://www.wikidata.org/wiki/Q142999"><title>Wikidata</title></ref></item>
+         <item><ref target="https://viaf.org/viaf/4929593"><title>VIAF</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/118531425"><title>GND</title></ref></item>
       </list>
    </note>
 </person>
@@ -1796,6 +1795,23 @@
       </list>
    </note>
    <!-- ../collections/armenian/MS_Arm_f_1.xml#MS_Arm_f_1%2Ditem3 -->
+</person>
+
+<person xml:id="person_231">
+   <persName type="display">Step‘anos, acquirer of MS. Arm. e. 1</persName>
+   <persName type="variant" xml:lang="hy">Ստեփանոս</persName>
+   <persName type="variant" xml:lang="hy">Ստեփանոսն</persName>
+   <persName type="variant" xml:lang="hy">Ստեփանոսս</persName>
+   <persName type="variant" xml:lang="hy">զՍտեփանոսն</persName>
+   <note>In the colophon of MS. Arm. e. 1 (1497), ff. 284v–285r, he records that he acquired the book with his lawful earnings as a memorial for himself and his family.</note>
+   <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem4 -->
+</person>
+
+<person xml:id="person_232">
+   <persName type="display">Atom, Catholicos of Ałt‘amar</persName>
+   <persName type="variant" xml:lang="hy">Ատոմ</persName>
+   <note>Named in the dating formula of MS. Arm. e. 1, f. 285v a.</note>
+   <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem4 -->
 </person>
                 
             <person xml:id="person_9963139">
