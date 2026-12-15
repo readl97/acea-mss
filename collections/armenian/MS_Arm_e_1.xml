@@ -1,17 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_26">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>OXFORD ARMENIAN MANUSCRIPTS CATALOGUE ONLINE</title>
-            <funder>JISC-??-</funder>
-            <principal>Gillian Evison</principal>
+            <title>MS. Arm. e. 1</title>
+            <funder>[Agreed Bodleian funding statement still to be supplied]</funder>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>Sukias Baronian</persName>
+            </respStmt>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>F. C. Conybeare</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Cataloguer</resp>
+               <resp when="2026">Encoding</resp>
+               <persName>Lewis Read</persName>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Bodleian Library</publisher>
-            <date calendar="#Gregorian">[Date when first made available]</date>
+            <date calendar="#Gregorian">[Date of first online publication to be confirmed]</date>
             <pubPlace>
                <address>
                   <addrLine>Department of Special Collections</addrLine>
@@ -19,16 +31,10 @@
                   <street>Broad Street</street>
                   <settlement>Oxford</settlement>
                   <postCode>OX1 3BG</postCode>
-                  <addrLine>
-                     <ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian
-                        Library</ref>
-                  </addrLine>
-                  <addrLine>
-                     <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
-                  </addrLine>
+                  <addrLine><ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian Library</ref></addrLine>
+                  <addrLine><email>specialcollections.enquiries@bodleian.ox.ac.uk</email></addrLine>
                </address>
             </pubPlace>
-            <idno>OCIMCO</idno>
             <idno type="msID">MS_Arm_e_1</idno>
             <idno type="catalogue">Armenian</idno>
          </publicationStmt>
@@ -41,166 +47,172 @@
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
                   <collection type="main">MSS. Arm. e.</collection>
-                  <idno type="shelfmark">MS. Arm. e. 1</idno><idno type="ieArk">ark:29072/x0k0698758r3</idno><idno type="crArk">ark:29072/x0jw827b75f7</idno>
+                  <idno type="shelfmark">MS. Arm. e. 1</idno>
+                  <idno type="ieArk">ark:29072/x0k0698758r3</idno>
+                  <idno type="crArk">ark:29072/x0jw827b75f7</idno>
                </msIdentifier>
+
                <msContents>
-                  <summary>Gospels, A.D. 1497</summary>
-                  <msItem xml:id="MS_Arm_e_1-item1" n="1">
+                  <summary>
+                     <p>Armenian Four Gospels, preceded by a cycle of sixteen full-page miniatures (ff. 1v–16r) and the <title key="work_375">Letter to <persName key="person_176">Carpianus</persName></title> with the <title key="work_848">Eusebian canon tables</title> (ff. 16v–21r). Each Gospel is introduced by an Argument, a numbered index of section titles and an evangelist portrait. Pentecostal Lessons and Eusebian section numbers mark divisions in the text, with concordances in the lower margins. Matthew 16:2b–3 and Mark 16:9–20 are absent. Mark 1:1 includes “Son of God,” Luke 22:43–44 is present, and John 7:53–8:11 appears in sequence in the main text. The principal colophon occupies ff. 283r–286r. Short copyist’s notes occur throughout the Gospel sequence, and later Armenian notes appear at the beginning and end of the volume.</p>
+                  </summary>
 
-                     <editor role="copyist" key="person_80">
-                        <persName xml:lang="en" type="supplied">Grigor of Aghthamar</persName>
-                           (<persName xml:lang="hy">Գրիգորիս Աղթամարցի</persName>) </editor>
-
-
+                  <msItem xml:id="MS_Arm_e_1-item1">
+                     <locus from="1v" to="16r">ff. 1v–16r</locus>
+                     <title xml:lang="en">Miniatures</title>
                      <textLang mainLang="hy">Armenian</textLang>
-                     <msItem>
-                        <listBibl>
-                           <bibl><ref target="https://archive.org/details/catalogueofarmen00bodl/page/n15/mode/2up?view=theater">Baronian and Conybeare, Catalogue of the Armenian manuscripts in
-                                 the Bodleian Library, no. 9, pp. 10-11.</ref></bibl>
-                        </listBibl>
+                     <note type="contents-detail">Opening cycle of sixteen full-page miniatures with Armenian captions and occasional figure labels. Two facing pages, <locus from="6v" to="7r">ff. 6v–7r</locus>, contain unpainted double red frames.</note>
+                     <note type="contents-detail">f. 1v: Annunciation at the Well</note>
+                     <note type="contents-detail">f. 2r: Nativity with the Adoration of the Magi</note>
+                     <note type="contents-detail">f. 3v: Presentation in the Temple</note>
+                     <note type="contents-detail">f. 4r: Baptism of Christ</note>
+                     <note type="contents-detail">f. 5v: Transfiguration</note>
+                     <note type="contents-detail">f. 6r: Raising of Lazarus</note>
+                     <note type="contents-detail">f. 7v: Washing of the Feet</note>
+                     <note type="contents-detail">f. 8r: Entry into Jerusalem</note>
+                     <note type="contents-detail">f. 9v: Crucifixion</note>
+                     <note type="contents-detail">f. 10r: Entombment</note>
+                     <note type="contents-detail">f. 11v: Descent</note>
+                     <note type="contents-detail">f. 12r: Holy Women at the Sepulchre</note>
+                     <note type="contents-detail">f. 13v: Ascension</note>
+                     <note type="contents-detail">f. 14r: Pentecost</note>
+                     <note type="contents-detail">f. 15v: Enthroned Christ.</note>
+                     <note type="contents-detail">f. 16r: Apparition of the Holy Cross from the East</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_e_1-item2">
+                     <locus from="16v" to="21r">ff. 16v–21r</locus>
+                     <title xml:lang="en">Letter to <persName key="person_176">Carpianus</persName> and Eusebian canon tables</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">The Armenian version of <title key="work_375"><persName key="person_175">Eusebius</persName>’s Letter to <persName key="person_176">Carpianus</persName></title> occupies the first opening, with facing figures of <persName key="person_175">Eusebius</persName> and <persName key="person_176">Carpianus</persName>. The <title key="work_848">ten canons</title> follow on eight decorated pages.</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_e_1-item3">
+                     <locus from="22r" to="282v">ff. 22r–282v</locus>
+                     <title xml:lang="en">Four Gospels</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">Each Gospel opens with a decorated headpiece and a figured initial. Pentecostal Lessons are marked by decorated initials and marginal ornaments. Eusebian section numbers appear beside the text, with concordances in the lower margins.</note>
+                     <note type="contents-detail">Matthew 16:2b–3: The weather signs and the saying about the signs of the times are absent. On <locus from="60r">f. 60r b</locus>, the opening of v. 2 leads directly into v. 4. Baronian and Conybeare cite the omission as Matthew 16:3.</note>
+                     <note type="contents-detail">Mark 1:1: The words “Son of God” are present (<locus from="99r">f. 99r</locus>).</note>
+                     <note type="contents-detail">Mark 16:9–20: The Longer Ending is absent. Mark ends at 16:8, and Luke’s Argument follows in the same column (<locus from="145v">f. 145v</locus>).</note>
+                     <note type="contents-detail">Luke 22:43–44: Both verses, describing the angel strengthening Jesus and his sweat falling like drops of blood, are present (<locus from="215v">f. 215v</locus>).</note>
+                     <note type="contents-detail">John 7:53–8:11: The episode of the woman taken in adultery is present in sequence (<locus from="246r" to="246v">ff. 246r–246v</locus>). A short red rubric in the intercolumn space on <locus from="246r">f. 246r</locus> appears to label the episode. John 8:12 follows on <locus from="246v">f. 246v b</locus> with an ornamental initial.</note>
+
+                     <msItem xml:id="MS_Arm_e_1-item3-1">
+                        <locus from="24r" to="97r">ff. 24r–97r</locus>
+                        <title xml:lang="en" key="work_847">Gospel of Matthew</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">The Argument (<locus from="22r">f. 22r</locus>) and numbered section titles (<locus from="22r" to="23r">ff. 22r–23r</locus>) precede the portrait of Matthew writing (<locus from="23v">f. 23v</locus>). The Gospel opens on <locus from="24r">f. 24r</locus>.</note>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_e_1-item3-2">
+                        <locus from="99r" to="145v">ff. 99r–145v</locus>
+                        <title xml:lang="en" key="work_846">Gospel of Mark</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">The Argument (<locus from="97v">f. 97v a</locus>) is followed by the numbered section titles (<locus from="97v" to="98r">ff. 97v–98r</locus>) and the portrait of Mark (<locus from="98v">f. 98v</locus>). The Gospel opens on <locus from="99r">f. 99r</locus>.</note>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_e_1-item3-3">
+                        <locus from="148r" to="223v">ff. 148r–223v</locus>
+                        <title xml:lang="en" key="work_845">Gospel of Luke</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">The Argument begins below Mark’s explicit and continues onto <locus from="146r">f. 146r</locus> (<locus from="145v" to="146r">ff. 145v–146r</locus>). The numbered section titles (<locus from="146r" to="147r">ff. 146r–147r</locus>) and the portrait of Luke writing (<locus from="147v">f. 147v</locus>) follow. The Gospel opens on <locus from="148r">f. 148r</locus>.</note>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_e_1-item3-4">
+                        <locus from="225r" to="282v">ff. 225r–282v</locus>
+                        <title xml:lang="en" key="work_844">Gospel of John</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">The Argument begins below Luke’s explicit on <locus from="223v">f. 223v</locus>. The numbered section titles (<locus from="223v" to="224r">ff. 223v–224r</locus>) and the portrait of John dictating to Prochorus (<locus from="224v">f. 224v</locus>) follow. The Gospel opens on <locus from="225r">f. 225r</locus> and ends on <locus from="282v">f. 282v a</locus>.</note>
                      </msItem>
                   </msItem>
+
+                  <msItem xml:id="MS_Arm_e_1-item4">
+                     <locus from="283r" to="286r">ff. 283r–286r</locus>
+                     <title xml:lang="en">Principal colophon</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <colophon xml:lang="hy">Փառք անսկիզբն եւ զկզբն ամենայնի, անեղէին եւ գոյացուցչին բնաւից, անվախճան եւ անսահման էացուցչին, սահմանիչ եւ կատարումն բոլորեցիցս, երիցս միակին, եզակի եւ միում ա(ստուա)ծութե(ան), որ անշարժ գոլով շարժէ զարարածս ի կեանս եւ ի փրկութի(ւն), էիցս էակն եւ կենդանեաց կեանքն, որ անփոփոխ գոլով միշտ յէութե(ան), անեզրն եւ անվայրափակն։ Լրումն եւ բովանդակիչ ամ(ենայն)ի։ Եւ յամեն[ես]եայնս է, եւ յամ(ենայն)է անհաս է, որպէս ի մասունս եւ ի բոլորս, եւ ինքն ոչ մասն եւ ոչ բոլոր։ Որպէս թէ զմասն եւ զբոլորն զամ(ենայն) ինքն ունելով, եւ կրէ զամ(ենայն) բանիւ զաւրութե(ան) իւրոյ։ Գերալիր գոլով լնու զամ(ենայն), եւ անհաս է յամենայնէ, որում բան եւ իմաստութի(ւն) եւ լեզու տուեալ բոլոր էիցս, ի բոլոր էիցս հանցուք ա(ւր)հնութի(ւն) եւ փառս հաւր եւ որդոյ եւ հոգոյն ս(ր)բոյ։ Իսկ չորից աւետարանչացն խորհուրդ բազմաւրինակ իմն ցուցմամբ տեսանի։ Զի ոմանք ասեն, թէ չորից աւետարանչացն են աւրինակ չորք անկիւնք արարածոց՝ արեւելք, արեւմուտք, հիւսիս, հարաւ։ Պարտ էր համասփիւռ քարոզել զաւետարանն։ Իսկ ոմանց հաճոյ թուեցաւ ըստ չորից մշտահոս գետոցն յադենական աղբերէն յառաջ խաղացեալ առ ի տիեզերաց առոգումն՝ Փիսոն, Գեհոն, Տիգրիս, Եփրատէս։ Եւ սոցայ գոլով նմանապէս թւով ուռճացեալք ի կենդանական աղբերէն առոգանել զպասքեալ միտս մարդկային բնութե(ան)ս։ Նոյն աւրինակ ըստ տեսութե(ա)ն Եզեկիելի քառակերպեան աթոռոյ՝ մարդ, առեւծ, եզն, արծիւ, զանմարմնոցն Տ(է)ր տեսանելով բազմեալ ի փառացն աթոռ, իմանալի ցուցմամբ ըզխնամս բոլոր բնութե(ան)ս զակնարկումն, որ ա(ստուա)ծապէս եւ տիրաբար բերմամբ նշանակէ զլինելն առ հողածինս, հրեղինացն անմահից զմահկանացուս առնել հաղորդս։ Եւ եւս ի գերակատար հանել ի փառս, վասն զի փառաց թագաւորն Ք(րիստո)ս, փառակիցն հաւր եւ հոգւոյն ս(ր)բոյ, զմերս առնելով բնութի(ւն), ինքեան միացոյց ա(ստուա)ծութե(ան), ուսուցանելով մի որդի դաւանել, որ յԱ(ստուծո)յ հաւրէ եւ որ ի Մարիամայ ս(ուր)բ կուսէ, անճառ միութ(եամ)բ, զոր աւետարանական ուսուցանեն բանք մինչ ի կատարած, հաւանութ(եամ)բ հաւատալ հաստատ կարգօք։ Ի նոյն յարելով յառաքելաւանդն քարոզութի(ւ)ն, որ զա(ստուա)ծախաւսն վարդապետութի(ւն) դրոշմեալ զսակաւս ի բազմացն, առ ի հաւատալ թէ Յ(իսու)ս Ք(րիստո)ս է որդի Ա(ստուծո)յ, ըստ վեհին Յովհաննու հաւատալ եւ ըզկեանս ընդունել յանուն ն(որ)ա։ Որ է պատգամ եւ պատուիրան։ Սպառնալիս եւ աւետիս։ Զի որք հաւատան պատգամացն եւ պահեն զպատուիրանն, ապրին ի սպառնալեացն եւ հասանեն աւետեացն։ Զոր տեսեալ եւ իմացեալ զսորա անճառելի աւետիքն եւ զահագին զսպառնալիքն եւ զամենեցուն զփրկագործութե(ան) խորհուրդ։ Ամենա(ւր)հ[ն]եալ եւ հոգիացեալն ի գործս ամ(ենայն) առաքինութե(ան)ց <persName key="person_231">Ստեփանոսն</persName>, զարհուրելով ի սպառնալեացն եւ փափաքելով աւետեացն, ստացաւ զանառիկ մեծութիւնս եւ զանկողոպտելի գանձս զս(ուր)բ աւետարանս, յիշատակ բարի իւրն եւ ծնաւղացն իւրոց Գրիգորին եւ Թուրվանդին, եւ եղբարցն Միրանշին, եւ որդոյ նորին Մաղսուդին։ Եւ հաւրեղբաւրն Շաքարին։ Եւ մեծ պապուն Կարապետին եւ Եւատշին, եւ այլ ամ(ենայն) արեան մերձաւորաց՝ կենդանեացն եւ հանգուցելոցն առ հասարակ։ Ա(ստուա)ծ ողորմի ասացէք, եւ Ա(ստուա)ծ ձեզ եւ մեզ ողորմի յա(ւր)հ(ն)ութ(եա)ն պահուն։ Ամէն։ Ես <persName key="person_231">Ստեփանոսս</persName> ստացայ ս(ուր)բ աւետարանս ի հալալ եւ յարդար վաստակոց իմոց, յիշատակ հոգոյ իմոյ, եւ կենակցին իմոյ Շնո[ր]հվորին, եւ դըստերն Մեխրուբանին, եւ Գուխարին, Փընջուն, Խանումին եւ ջոջ մամուն Անանցին, եւ փեսային իմոյ Ստեփանոսին, եւ Մխիթարին, եւ որդոյն Թորոսին։ Ա(ստուա)ծ անփորձ կենաւք պահէ զս(ոս)ա։ Ամէն։ Եւ արդ ես յետինս ի կրաւնաւորաց եւ անպիտան եւ անարժանս ի մանկունս եկեղեցւոյ, եւ անիմաստս ի գիրս գրչութե(ան), <persName key="person_80">Գրիգոր</persName> սոսկ անուն աբեղա։ Շնորհիւ տ(եառ)ն սկսայ եւ ողորմութ(եամ)բ նորին կատարեցի զս(ուր)բ աւետարանս ի թուայկանիս Հայոց Մեծաց ՋԽԶ, ի յա(ստուա)ծապահ աթոռս <placeName key="place_16">Ահթամար</placeName>, ընդ հովանեաւ երկնանման եւ պայծառազարդ <orgName key="org_7">ս(ուր)բ խաչի տաճարիս</orgName>։ Եւ ի հայրապետութե(ա)ն տ(եառ)ն <persName key="person_232">Ատոմ</persName> կ(ա)թ(ո)ղ(իկո)սի։ Արդ, որք ճաշակէք յա(ստուա)ծային բուրաստանէս եւ յամենալի սեղանոյս, եւ որք պատահէք սմա տեսութ(եամ)բ կամ ընթերցմամբ, յիշեսջիք յաղաւթս ձեր եւ ի սոսկալի ժամ ս(ուր)բ պատարագին <persName key="person_231">Ստեփանոսն</persName> եւ զկենակիցն իւր, եւ մեղաց թողութի(ւն) խնդրեցէք ի Ք(րիստոս)է, զի ողորմածն Ա(ստուա)ծ ողորմութի(ւն) շնորհեսցէ մեզ եւ ձեզ։ Ամէն։ Եւ զծնաւղն իւր եւ զամ(ենայն) վերոյ գրեալն ի սմա, եւ Ա(ստուա)ծ ողորմի ասել առաջի անմահ գառինն Ա(ստուծո)յ, որ պատարագի ի փըրկութի(ւն) ամ(ենայն) հաւատացելոց։ Ընդ նոսին աղաչեմ եւ յերեսս անկեալ պաղատեմ յիշման արժանի առնել զանպիտան գրիչս եւ զծընաւղսն իմ զՍարգիս եւ զԽալիմ եւ զեղբարքն իմ, նաեւ զվարպետն իմ, որ ուսոյց մեզ զարուեստ գրչութե(ան), յիշեցէք ի բարին Ք(րիստո)ս։ Եւ Ա(ստուա)ծ, որ աղբեւրն է բարեաց եւ տուող ողորմութե(ան)ց, մեզ յուսողացս եւ ձեզ յիշողացդ առհասարակ ողորմեսցի։ Ամէն։ Այլ եւ աղաչեմ անմեղադիր լինել խոշորութե(ան) գրիս եւ սխալանաց, զի անընդունակ եմ արուեստի գրչութե(ան) եւ բազում մեղաց ցնորիւք պաշարեալ, այլ ի սիրոյ հարկեալ եւ սիրով վճարեալ։ Դարձեալ յիշեցէք, յիշեցէք ի Ք(րիստո)ս <persName key="person_231">զՍտեփանոսն</persName>, որ ստացաւ ս(ուր)բ աւետարանս յիշատակ բարի հոգոյն իւրոյ։ Որք հանդիպէք, յիշեցէք ի Ք(րիստո)ս եւ Ա(ստուա)ծ ողորմի ասացէք նմայ։</colophon>
+                     <note type="contents-detail">The colophon opens with a Trinitarian doxology and an exposition of the symbolism of the four Gospels. <persName key="person_231">Step‘anos</persName>, son of Grigor and T‘urvand, records that he acquired the book with his lawful earnings as a memorial for himself and his family. The scribe, the monk <persName key="person_80">Grigor</persName>, completed the manuscript at the <orgName key="org_7">Church of the Holy Cross</orgName> on <placeName key="place_16">Ałt‘amar</placeName> in Armenian Era 946 (1497), during the catholicosate of <persName key="person_232">Atom</persName>. He asks readers to remember <persName key="person_231">Step‘anos</persName> and his family, as well as himself, his parents Sargis and Xalim, his brothers and his teacher.</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_e_1-item5">
+                     <locus from="22v">f. 22v</locus>
+                     <locus from="23r">f. 23r</locus>
+                     <locus from="97r">f. 97r</locus>
+                     <locus from="98r">f. 98r</locus>
+                     <locus from="146r">f. 146r</locus>
+                     <locus from="147r">f. 147r</locus>
+                     <locus from="282v">f. 282v</locus>
+                     <title xml:lang="en">Short copyist’s notes</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">Short notices in or close to the principal book hand, chiefly requesting remembrance.</note>
+                  </msItem>
+
+                  <msItem xml:id="MS_Arm_e_1-item6">
+                     <locus from="ir">f. ir</locus>
+                     <locus from="iv">f. iv</locus>
+                     <locus from="1r">f. 1r</locus>
+                     <locus from="286v">f. 286v</locus>
+                     <title xml:lang="en">Later notes</title>
+                     <textLang mainLang="hy">Armenian</textLang>
+                     <note type="contents-detail">Notes in later Armenian cursive hands at the beginning and end of the volume.</note>
+                  </msItem>
                </msContents>
+
                <physDesc>
                   <objectDesc form="codex">
-                     <supportDesc material="cotton_paper">
-                        <extent>
-                           <dimensions type="leaf" unit="in">
-                              <height>7.25"</height>
-                              <width>5.25"</width>
-                           </dimensions>
-                        </extent>
+                     <supportDesc material="chart">
+                        <support>Oriental glazed cotton paper.</support>
+                        <extent>i + 286 folios. <dimensions type="leaf" unit="in"><height>7.25</height><width>5.25</width></dimensions></extent>
+                        <condition>
+                           <p>The fore-edge is darkened and uneven. F. 18 has lost its lower outer corner and f. 148 its upper outer corner. F. 145 has a fore-edge notch, and f. 147 is creased. Repairs are visible along the inner edge of f. 1r and near the gutter of the final leaves. Writing on ff. iv and 286v is rubbed. The opening miniatures show scattered pigment loss, particularly on f. 13v, and traces of offsetting on facing pages, including ff. 9r and 11r.</p>
+                        </condition>
                      </supportDesc>
                      <layoutDesc>
-                        <layout columns="2">
-                           <dimensions type="line-height" unit="mm"/>
-                        </layout>
+                        <layout columns="2" writtenLines="20 21">Two columns generally of 20 or 21 lines each. Frame ruling is visible around the illuminations. Written area <dimensions type="written" unit="in"><height>5.125</height><width>3.625</width></dimensions></layout>
                      </layoutDesc>
                   </objectDesc>
                   <handDesc>
-                     <handNote scope="major" script="bolorgir">Written in <ref target="https://armenian.bodleian.ox.ac.uk/about#bolorgir">Bolorgir</ref>
-                        script</handNote>
+                     <handNote scope="major" script="bolorgir">The Gospel text and principal colophon (ff. 283r–286r) are written in the same regular, sloping bolorgir, in black ink with red initials and rubrics. The colophon identifies the copyist as <persName key="person_80">Grigor</persName>, a monk writing at <placeName key="place_16">Ałt‘amar</placeName>. Several short remembrance notices are in the same or a closely similar hand.</handNote>
+                     <handNote scope="minor">Later Armenian cursive hands appear on ff. ir, iv, 1r and 286v.</handNote>
                   </handDesc>
+                  <decoDesc>
+                     <decoNote>Sixteen full-page miniatures in the opening cycle (ff. 1v–16r), with two additional unpainted double red frames (ff. 6v–7r). Four patterned and three plain textile guards survive in the cycle. The Eusebian material occupies ten decorated pages (ff. 16v–21r), two for the <title key="work_375">Letter to <persName key="person_176">Carpianus</persName></title> and eight for the <title key="work_848">canon tables</title>.</decoNote>
+                     <decoNote>Each Gospel is preceded by a full-page evangelist portrait and opens with a large decorated headpiece and a figured initial. Pentecostal Lessons are marked by decorated initials and marginal arabesques, some incorporating small figures. The principal colophon opens with an initial formed by two birds (f. 283r).</decoNote>
+                  </decoDesc>
+                  <bindingDesc>
+                     <p>Oriental leather binding with a flap, covered in yellow silk (Baronian and Conybeare, col. 10).</p>
+                  </bindingDesc>
                </physDesc>
+
                <history>
                   <origin>
-                     <origDate calendar="#Gregorian" when="1497">1497</origDate>
+                     <p>The monk <persName key="person_80">Grigor</persName> completed the manuscript at the <origPlace><orgName key="org_7">Church of the Holy Cross</orgName> on <placeName key="place_16">Ałt‘amar</placeName>, <placeName key="place_17">Lake Van</placeName></origPlace>, in Armenian Era 946 (<origDate calendar="#Gregorian" when="1497">1497</origDate> CE), during the catholicosate of <persName key="person_232">Atom</persName> (f. 285v a).</p>
                   </origin>
-                  <acquisition>This MS. was bought from Mr. Joseph Bayan on Aug. 28,
-                     1883.</acquisition>
+                  <provenance><persName key="person_231">Step‘anos</persName>, son of Grigor and T‘urvand, records that he acquired the book with his lawful earnings as a memorial for himself and his family (ff. 284v–285r).</provenance>
+                  <acquisition when="1883-08-28">The Bodleian purchased the manuscript from Joseph Bayan on 28 August 1883 (Baronian and Conybeare, col. 11).</acquisition>
                </history>
+
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>Manuscript description based on: Baronian, Sukias, Rev.; Conybeare,
-                           F. C. (Frederick Cornwallis); Catalogue of the Armenian manuscripts in
-                           the Bodleian Library; Oxford, at the Clarendon Press 1918</source>
+                        <source>Description revised by Lewis Read. The earlier description is Baronian and Conybeare (1918), Catalogue of the Armenian Manuscripts in the Bodleian Library, no. 9, cols. 10–11.</source>
                      </recordHist>
                      <availability status="restricted">
-                        <p>Entry to read in the Library is permitted only on presentation of a valid
-                           reader's card (for admissions procedures contact <ref target="http://www.bodleian.ox.ac.uk/services/admissions/">Bodleian
-                              Admissions</ref>). </p>
+                        <p>
+                           In order to protect and preserve this artefact, access to it is restricted, and readers are asked to work from reproductions and published descriptions as far as possible. If you require access to the original, please submit your request through the Bodleian Archives and Manuscript Request service. When your request is received, you will be asked to provide further information outlining the subject of your research, the importance of this item to that research, and the resources you have already consulted. Your application will then be considered by our curatorial staff. Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact Bodleian Admissions).
+                        </p>
                      </availability>
                   </adminInfo>
-                  <surrogates>
-                     <bibl type="digital-facsimile" subtype="partial">
-                        <ref target="https://digital.bodleian.ox.ac.uk/objects/e13a514c-27fa-4320-938b-101658220272/">
-                           <title>Digital Bodleian</title>
-                        </ref>
-                        <note>(41 selected images only)</note>
-                     </bibl>
-                  </surrogates>
+                  <!--Add a <surrogates> entry when the verified Digital Bodleian facsimile URL is available.-->
                </additional>
             </msDesc>
          </sourceDesc>
       </fileDesc>
-      <encodingDesc>
-         <classDecl>
-            <taxonomy xml:id="LCSH">
-               <bibl>
-                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress
-                     Subject Headings</ref>
-               </bibl>
-            </taxonomy>
-            <taxonomy xml:id="local_class">
-               <category xml:id="commentary">
-                  <catDesc>Commentary</catDesc>
-               </category>
-               <category xml:id="supercommentary">
-                  <catDesc>Supercommentary</catDesc>
-               </category>
-               <category xml:id="indices">
-                  <catDesc>Indices</catDesc>
-               </category>
-               <category xml:id="translation">
-                  <catDesc>Translation</catDesc>
-               </category>
-               <category xml:id="multipleWorks">
-                  <catDesc>multipleWorks</catDesc>
-               </category>
-               <category xml:id="abridgement">
-                  <catDesc>Abridgement</catDesc>
-               </category>
-               <category xml:id="supplement">
-                  <catDesc>Supplement</catDesc>
-               </category>
-               <category xml:id="papers">
-                  <catDesc>Papers</catDesc>
-               </category>
-               <category xml:id="documents">
-                  <catDesc>Documents</catDesc>
-               </category>
-               <category xml:id="extract">
-                  <catDesc>Extract</catDesc>
-               </category>
-               <category xml:id="gloss">
-                  <catDesc>Gloss</catDesc>
-               </category>
-               <category xml:id="selection">
-                  <catDesc>Selection</catDesc>
-               </category>
-               <category xml:id="diagrams">
-                  <catDesc>Diagrams</catDesc>
-               </category>
-               <category xml:id="notes">
-                  <catDesc>Notes</catDesc>
-               </category>
-               <category xml:id="letters">
-                  <catDesc>Letters</catDesc>
-               </category>
-               <category xml:id="versification">
-                  <catDesc>Versification</catDesc>
-               </category>
-            </taxonomy>
-         </classDecl>
-      </encodingDesc>
-      <profileDesc>
-         <textClass>
-            <keywords scheme="#LCSH">
-               <list>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/sh85098523#concept" key="subject_sh85098523">Passion narratives (Gospels)</term>
-                  </item>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/sh2011002491#concept" key="subject_sh2011002491">Akdamar Island (Turkey)</term>
-                  </item>
-               </list>
-            </keywords>
-         </textClass>
-      </profileDesc>
       <revisionDesc>
-         <change when="2017-07-26">
-            <persName>James Cummings</persName> Up-converted the markup using <ref target="https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl">https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl</ref>
-         </change>
-         <change when="2012-01-16">
-            <persName>Robin Meyer</persName>
-         </change>
+         <change when="2026-12-15"><persName>Lewis Read</persName> Record complete</change>
       </revisionDesc>
    </teiHeader>
-   <facsimile>
-      <graphic url="cat_pdf/p9.pdf"/>
-      <graphic url="cat_pdf/p11.pdf"/>
-   </facsimile>
    <text>
       <body>
          <p><!--Body paragraph provided for validation and future transcription--></p>
