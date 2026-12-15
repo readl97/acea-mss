@@ -225,7 +225,37 @@
    <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem4 -->
 </place>
 
+<place type="island" xml:id="place_16">
+   <placeName type="index">Ałt‘amar</placeName>
+   <placeName type="variant" xml:lang="hy">Աղթամար</placeName>
+   <placeName type="variant" xml:lang="hy">Ահթամար</placeName>
+   <placeName type="variant">Aghthamar</placeName>
+   <placeName type="variant">Akhtamar</placeName>
+   <placeName type="variant" xml:lang="tr">Akdamar Adası</placeName>
+   <note>Island in Lake Van where the monk Grigor completed MS. Arm. e. 1 in 1497. The colophon gives the form Ահթամար.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q32083"><title>Wikidata</title></ref></item>
+         <item><ref target="https://vocab.getty.edu/page/tgn/4000453"><title>Getty TGN</title></ref></item>
+         <item><ref target="https://pleiades.stoa.org/places/359852689"><title>Pleiades</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem4 -->
+</place>
 
+<place type="lake" xml:id="place_17">
+   <placeName type="index">Lake Van</placeName>
+   <placeName type="variant" xml:lang="hy">Վանայ լիճ</placeName>
+   <note>The island of Ałt‘amar, where MS. Arm. e. 1 was copied, lies in Lake Van.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q126307"><title>Wikidata</title></ref></item>
+         <item><ref target="https://vocab.getty.edu/page/tgn/1119011"><title>Getty TGN</title></ref></item>
+         <item><ref target="https://pleiades.stoa.org/places/874772"><title>Pleiades</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1 -->
+</place>
             
             <place type="settlement" xml:id="place_1341">
                <placeName type="index">Memnoneia - Djeme (Thebes west)</placeName>
@@ -554,6 +584,21 @@
       <bibl><ref target="https://arar.sci.am/dlibra/publication/190529/edition/173041/content">V. M. Petrosyanc‘, “Թեղենյաց վանքը իբրև մշակութային կենտրոն”, Patma-banasirakan handes 1 (1982), pp. 121–129.</ref></bibl>
    </note>
    <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem4 -->
+</org>
+
+<org xml:id="org_7">
+   <orgName type="display">Church of the Holy Cross, Ałt‘amar</orgName>
+   <orgName type="variant" xml:lang="hy">Սուրբ Խաչ</orgName>
+   <orgName type="variant" xml:lang="hy">ս(ուր)բ խաչի տաճարիս</orgName>
+   <orgName type="variant">Cathedral of the Holy Cross, Aghtamar</orgName>
+   <note>Church on the island of Ałt‘amar in Lake Van where the monk Grigor completed MS. Arm. e. 1 in 1497.</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q1281985"><title>Wikidata</title></ref></item>
+         <item><ref target="https://pleiades.stoa.org/places/359852688"><title>Pleiades</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem4 -->
 </org>
          
          <org xml:id="org_3025">
