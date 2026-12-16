@@ -2808,16 +2808,21 @@
                     <!-- ../collections/armenian/MS_Arm_f3.xml#MS_Arm_f3%2Ditem8 -->
                 </bibl>
 
-                <bibl xml:id="work_601">
-                    <title type="uniform">Book of Lamentations</title>
-                    <title type="variant">A large selection made, without regard to order, from the
-                        Book of Elegies of Gregory of Narek.</title>
-                    <title type="variant">Matean Ołbergut'ean</title>
-                    <title type="variant">Մատեան Ողբերգութեան</title>
-                    <title type="variant">Մատեան ողբերգութեան</title>
-                    <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Arm_f_9.xml#MS_Arm_f_9%2Ditem1 -->
-                </bibl>
+<bibl xml:id="work_601">
+    <title type="uniform">Book of Lamentations</title>
+    <title type="variant">Matean Ołbergut'ean</title>
+    <title type="variant">Մատեան Ողբերգութեան</title>
+    <title type="variant">Մատեան ողբերգութեան</title>
+    <title type="variant">Book of Lamentation</title>
+    <note type="links">
+       <list type="links">
+          <item><ref target="https://www.wikidata.org/wiki/Q19671484"><title>Wikidata</title></ref></item>
+       </list>
+    </note>
+    <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem1 -->
+    <!-- ../collections/armenian/MS_Arm_f_9.xml#MS_Arm_f_9%2Ditem1 -->
+    <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem2 -->
+</bibl>
 
                 <bibl xml:id="work_603">
                     <title type="uniform">On Prayer, in 150 chapters.</title>
@@ -4531,6 +4536,15 @@
                    </note>
                    <!-- ../collections/armenian/MS_Arm_d_2.xml#MS_Arm_d_2%2Ditem1 -->
                 </bibl>
+
+                <bibl xml:id="work_943">
+                   <title type="uniform">Žamagirkʿ (Armenian Book of Hours)</title>
+                   <title type="variant" xml:lang="hy">Ժամագիրք</title>
+                   <title type="variant">Breviary</title>
+                   <title type="variant" xml:lang="hy">Կարգաւորութիւն Հասարակաց Աղօթից</title>
+                   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1 -->
+                </bibl>
+                            
                 
             </listBibl>
         </body>
