@@ -203,6 +203,7 @@
    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem21 -->
    <!-- ../collections/armenian/MS_Laud_Or_21.xml#MS_Laud_Or_21%2Ditem1 -->
    <!-- ../collections/armenian/MS_Arm_f_1.xml#MS_Arm_f_1%2Ditem2 -->
+<!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem2%2D2 -->
 </person>
 
                 <person xml:id="person_24">
@@ -502,24 +503,33 @@
                     <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem2 -->
                 </person>
 
-                <person xml:id="person_84">
-                    <persName type="display">Grigor Narekatsʻi, Saint, 951-1003</persName>
-                    <persName type="variant">Grigor, Narekatsʻi, Saint, 951 - 1003</persName>
-                    <persName type="variant">Grigor, Narekatsʻi, Saint, 951-1003</persName>
-                    <persName type="variant">Grigor, Narekatsʻi, Saint, 951-1003.</persName>
-                    <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem155 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem6 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem8 -->
-                    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem91 -->
-                    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem11 -->
-                    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem12 -->
-                    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem20 -->
-                    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem3 -->
-                    <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Arm_f_9.xml#MS_Arm_f_9%2Ditem1 -->
-                    <!-- ../collections/armenian/MS_Arm_g_4_R.xml#MS_Arm_g_4_R%2Ditem9 -->
-                </person>
+<person xml:id="person_84">
+    <persName type="display">Grigor Narekatsʻi, Saint, 951-1003</persName>
+    <persName type="variant">Grigor, Narekatsʻi, Saint, 951-1003.</persName>
+    <persName type="variant">Gregory of Narek</persName>
+    <persName type="variant">Grigor Narekacʿi</persName>
+    <persName type="variant">Grigor Narekac‘i</persName>
+    <persName type="variant" xml:lang="hy">Գրիգոր Նարեկացի</persName>
+    <note type="links">
+       <list type="links">
+          <item><ref target="https://www.wikidata.org/wiki/Q969758"><title>Wikidata</title></ref></item>
+          <item><ref target="https://d-nb.info/gnd/119161435"><title>GND</title></ref></item>
+       </list>
+    </note>
+    <!-- ../collections/armenian/MS_Arm_d_20.xml#MS_Arm_d_20%2Ditem1 -->
+    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem155 -->
+    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem6 -->
+    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem8 -->
+    <!-- ../collections/armenian/MS_Arm_e_18.xml#MS_Arm_e_18%2Ditem91 -->
+    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem11 -->
+    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem12 -->
+    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem20 -->
+    <!-- ../collections/armenian/MS_Arm_f_26.xml#MS_Arm_f_26%2Ditem3 -->
+    <!-- ../collections/armenian/MS_Arm_f_5.xml#MS_Arm_f_5%2Ditem1 -->
+    <!-- ../collections/armenian/MS_Arm_f_9.xml#MS_Arm_f_9%2Ditem1 -->
+    <!-- ../collections/armenian/MS_Arm_g_4_R.xml#MS_Arm_g_4_R%2Ditem9 -->
+    <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Dpart2 -->
+</person>
 
                 <person xml:id="person_85">
                     <persName type="display">Grigor Ostanc'i</persName>
@@ -1812,6 +1822,72 @@
    <persName type="variant" xml:lang="hy">Ատոմ</persName>
    <note>Named in the dating formula of MS. Arm. e. 1, f. 285v a.</note>
    <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem4 -->
+</person>
+
+<person xml:id="person_233">
+   <persName type="display">Yakub, scribe of MS. Arm. g. 2</persName>
+   <persName type="variant" xml:lang="hy">Յակուբ</persName>
+   <persName type="variant" xml:lang="hy">Յակուբ դպրի</persName>
+   <note>Copied the Žamagirkʿ from a choice exemplar for Zakʿaria the clerk. His colophon on ff. 208r–208v records its completion on 24 May 1637 (AE 1086).</note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D2 -->
+</person>
+
+<person xml:id="person_234">
+   <persName type="display">Zakʿaria the clerk</persName>
+   <persName type="variant" xml:lang="hy">Զաքարիայ դպրին</persName>
+   <note>The clerk for whom Yakub copied the Žamagirkʿ in MS. Arm. g. 2, as recorded in the colophon of 24 May 1637 (ff. 208r–208v).</note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D2 -->
+</person>
+
+<person xml:id="person_235">
+   <persName type="display">Iskandar, owner of MS. Arm. g. 2</persName>
+   <persName type="variant" xml:lang="hy">Իսկանդարն</persName>
+   <note>Son of Dawut and Gohar. A note on f. 41r dated 1645 (AE 1094) records his ownership and commemorates his parents, brothers and nephew.</note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D3 -->
+</person>
+
+<person xml:id="person_236">
+   <persName type="display">Zatour, owner of MS. Arm. g. 2</persName>
+   <note>Son of Mourouth and Belthel. An undated inscription on f. 7v records his ownership.</note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D4 -->
+</person>
+
+<person xml:id="person_237">
+   <persName type="display">Pʿilippos I Ałbakecʿi, Catholicos of All Armenians</persName>
+   <persName type="variant" xml:lang="hy">Փիլիպոս Ա Աղբակեցի</persName>
+   <persName type="variant" xml:lang="hy">Փիլիպպոսի</persName>
+   <note>Yakub names him as catholicos of Ēǰmiacin in the dating formula of the 1637 colophon of MS. Arm. g. 2 (ff. 208r–208v).</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q3381049"><title>Wikidata</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D2 -->
+</person>
+
+<person xml:id="person_238">
+   <persName type="display">Murad IV, Ottoman sultan</persName>
+   <persName type="variant">Sultan Murad</persName>
+   <persName type="variant" xml:lang="hy">սուլթան Մուրատ խոնքարի</persName>
+   <note>Ottoman sultan from 1623 to 1640. Yakub dates the completion of the Žamagirkʿ in MS. Arm. g. 2 to his reign (1637, ff. 208r–208v).</note>
+   <note type="links">
+      <list type="links">
+         <item><ref target="https://www.wikidata.org/wiki/Q174762"><title>Wikidata</title></ref></item>
+         <item><ref target="https://d-nb.info/gnd/118585797"><title>GND</title></ref></item>
+      </list>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D2 -->
+</person>
+
+<person xml:id="person_239">
+   <persName type="display">Zakʿaria Vanecʿi, Armenian Patriarch of Constantinople</persName>
+   <persName type="variant" xml:lang="hy">Զաքարիա Վանեցի</persName>
+   <persName type="variant" xml:lang="hy">Զաքարիայ վարդապետի</persName>
+   <note>The 1637 colophon of MS. Arm. g. 2 (ff. 208r–208v) names Zakʿaria vardapet as patriarch during his second tenure.</note>
+   <note type="bibliography">
+      <bibl><ref target="https://doi.org/10.5356/orient.60.65">Anahit Tovmasyan, ‘The Ottoman Government and the Disputes around the Throne of the Catholicoses of Holy Etchmiadzin in the Early Modern Period’, Orient 60 (2025), pp. 65–74, at p. 67.</ref></bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D2 -->
 </person>
                 
             <person xml:id="person_9963139">
