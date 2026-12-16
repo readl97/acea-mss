@@ -126,8 +126,9 @@
    <placeName type="index">Echmiadzin</placeName>
    <placeName type="variant">Ejmiatsin</placeName>
    <placeName type="variant">Etchmiadzin</placeName>
+   <placeName type="variant">Ēǰmiacin</placeName>
    <placeName type="variant" xml:lang="hy">Էջմիածնայ</placeName>
-   <note>Named as the see of Catholicos Yakob IV in the dating formula of MS. Arm. d. 7.</note>
+   <note>The colophons of MS. Arm. g. 2 (1637) and MS. Arm. d. 7 (1657) name Echmiadzin as the see of Catholicoi Pʿilippos I and Yakob IV respectively.</note>
    <note type="links">
       <list type="links">
          <item><ref target="https://www.wikidata.org/wiki/Q183394"><title>Wikidata</title></ref></item>
@@ -137,6 +138,7 @@
       </list>
    </note>
    <!-- ../collections/armenian/MS_Arm_d_7.xml#MS_Arm_d_7%2Ditem2 -->
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D2 -->
 </place>
 
 <place type="region" xml:id="place_11">
@@ -325,6 +327,7 @@
    <placeName type="variant">Byzantium</placeName>
    <placeName type="variant">Constantinopolis</placeName>
    <placeName type="variant" xml:lang="hy">Կոստանդինուպաւղսի</placeName>
+   <placeName type="variant" xml:lang="hy">Կոստանդինուպոլսի</placeName>
    <note type="links">
       <list type="links">
          <item>
@@ -337,8 +340,19 @@
                <title>Wikidata</title>
             </ref>
          </item>
+         <item>
+            <ref target="https://pleiades.stoa.org/places/520998">
+               <title>Pleiades</title>
+            </ref>
+         </item>
+         <item>
+            <ref target="https://d-nb.info/gnd/4073697-0">
+               <title>GND</title>
+            </ref>
+         </item>
       </list>
    </note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Ditem1%2D2 -->
 </place>
             
 <place type="settlement" xml:id="place_648771">
@@ -600,7 +614,16 @@
    </note>
    <!-- ../collections/armenian/MS_Arm_e_1.xml#MS_Arm_e_1%2Ditem4 -->
 </org>
-         
+
+<org xml:id="org_8">
+   <orgName type="display">Church of St Sargis the General and his son Martiros, Constantinople</orgName>
+   <orgName type="variant">Church of St Sargis and Martiros</orgName>
+   <note>Church and centre of Armenian manuscript production in seventeenth-century Constantinople. Greenwood associates MS. Arm. g. 2, completed by Yakub in 1637, with this church on the evidence of the principal colophon (ff. 208r–208v).</note>
+   <note type="bibliography">
+      <bibl><ref target="https://doi.org/10.2143/REA.29.0.2002628">Tim Greenwood, ‘An Unpublished Seventeenth-Century Armenian Psalter, a Constantinopolitan Scriptorium and Markos Patkerahan’, Revue des Études Arméniennes 29 (2003–2004), pp. 323–382, at p. 335, item (xiv).</ref></bibl>
+   </note>
+   <!-- ../collections/armenian/MS_Arm_g_2.xml#MS_Arm_g_2%2Dpart1 -->
+</org>
          <org xml:id="org_3025">
             <orgName>Apa Apollo Monasterion (Deir el-Bala’izah)</orgName>
             <note type="links"><list type="links">
