@@ -1,17 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/msDesc/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_95">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>OXFORD ARMENIAN MANUSCRIPTS CATALOGUE ONLINE</title>
-            <funder>JISC-??-</funder>
-            <principal>Gillian Evison</principal>
+            <title>MS. Arm. g. 2</title>
+            <funder>[Agreed Bodleian funding statement still to be supplied]</funder>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>Sukias Baronian</persName>
+            </respStmt>
+            <respStmt>
+               <resp>Original cataloguing (published 1918)</resp>
+               <persName>F. C. Conybeare</persName>
+            </respStmt>
+            <respStmt>
+               <resp when="2026">Cataloguer</resp>
+               <resp when="2026">Encoding</resp>
+               <persName>Lewis Read</persName>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <publisher>Bodleian Library</publisher>
-            <date calendar="#Gregorian">[Date when first made available]</date>
+            <date calendar="#Gregorian">[Date of first online publication to be confirmed]</date>
             <pubPlace>
                <address>
                   <addrLine>Department of Special Collections</addrLine>
@@ -19,15 +31,10 @@
                   <street>Broad Street</street>
                   <settlement>Oxford</settlement>
                   <postCode>OX1 3BG</postCode>
-                  <addrLine>
-                     <ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian Library</ref>
-                  </addrLine>
-                  <addrLine>
-                     <email>specialcollections.enquiries@bodleian.ox.ac.uk</email>
-                  </addrLine>
+                  <addrLine><ref target="http://www.bodleian.ox.ac.uk/libraries/collections">Bodleian Library</ref></addrLine>
+                  <addrLine><email>specialcollections.enquiries@bodleian.ox.ac.uk</email></addrLine>
                </address>
             </pubPlace>
-            <idno>OCIMCO</idno>
             <idno type="msID">MS_Arm_g_2</idno>
             <idno type="catalogue">Armenian</idno>
          </publicationStmt>
@@ -40,140 +47,202 @@
                   <institution>Oxford University</institution>
                   <repository>Bodleian Library</repository>
                   <collection type="main">MSS. Arm. g.</collection>
-                  <idno type="shelfmark">MS. Arm. g. 2</idno><idno type="ieArk">ark:29072/x01n79h545p8</idno><idno type="crArk">ark:29072/x01j92g862ch</idno>
+                  <idno type="shelfmark">MS. Arm. g. 2</idno>
+                  <idno type="ieArk">ark:29072/x01n79h545p8</idno>
+                  <idno type="crArk">ark:29072/x01j92g862ch</idno>
                </msIdentifier>
-               <msContents>
-                  <summary>Breviary, A.D. 1637 etc.</summary>
-                  <textLang mainLang="hy">Armenian</textLang>
-                  <msItem><listBibl><bibl><ref target="https://archive.org/details/catalogueofarmen00bodl/page/n19/mode/2up?view=theater">Baronian and Conybeare, Catalogue of the Armenian manuscripts in the
-                     Bodleian Library, no. 18, pp. 17-18.</ref></bibl></listBibl></msItem>
-               </msContents>
+
+               <head>A <title key="work_943">Žamagirkʿ</title> of 1637 with a later paper supplement containing <persName key="person_84" role="author">Gregory of Narek</persName>’s Prayer 94 and four canticles by <persName key="person_23" role="author">Nersēs Šnorhali</persName>.</head>
+
                <physDesc>
                   <objectDesc form="codex">
                      <supportDesc material="mixed">
-                        <extent>
-                           <dimensions type="leaf" unit="in">
-                              <height>3.625"</height>
-                              <width>2.625"</width>
-                           </dimensions>
-                        </extent>
+                        <support>The <title key="work_943">Žamagirkʿ</title> is on thin vellum and the later supplement on paper.</support>
+                        <extent>231 folios and one unfoliated rear flyleaf.</extent>
                      </supportDesc>
-                     <layoutDesc>
-                        <layout columns="1">
-                           <dimensions type="line-height" unit="mm"/>
-                        </layout>
-                     </layoutDesc>
                   </objectDesc>
-                  <handDesc>
-                     <handNote scope="major" script="Bolorgir">The original text is written in <ref target="https://armenian.bodleian.ox.ac.uk/about#bolorgir">Bolorgir</ref> of the 17th. cent. on thin vellum.</handNote>
-                     <handNote scope="minor" script="Notrgir">The part added after f. 208 is written in <ref target="https://armenian.bodleian.ox.ac.uk/about#notrgir">Nōtrgir</ref> and Bolorgir, by different wrtiers, of the 18th. cent., on paper.</handNote>
-                  </handDesc>
+                  <bindingDesc>
+                     <p>Both units share a worn reddish-brown leather binding over boards, with traces of blind-tooled foliate ornament. The spine bears a red label lettered in gilt. Two holes near the fore-edge of the rear board mark the positions of former fastenings. Two thongs and two studs. The date at which the paper supplement was incorporated into the volume remains undetermined.</p>
+                  </bindingDesc>
                </physDesc>
+
                <history>
-                  <origin>
-                     <origDate calendar="#Gregorian" when="1637">1637</origDate>
-                     (<origDate calendar="#Armenian" when="1637">1086</origDate> in the Armenian calendar)
-                  </origin>
-                  <acquisition>This MS. was bought from Mr. Joseph Bayan on Nov. 13, 1882.</acquisition>
+                  <acquisition when="1882-11-13">The Bodleian purchased the bound volume from Joseph Bayan on 13 November 1882 (Baronian and Conybeare, col. 18).</acquisition>
                </history>
+
                <additional>
                   <adminInfo>
                      <recordHist>
-                        <source>Manuscript description based on: Baronian, Sukias, Rev.; Conybeare, F. C. (Frederick Cornwallis); Catalogue of the Armenian manuscripts in the Bodleian Library; Oxford, at the Clarendon Press 1918</source>
+                        <source>Description revised by Lewis Read. The earlier description is Baronian and Conybeare (1918), Catalogue of the Armenian Manuscripts in the Bodleian Library, no. 18, cols. 17–18.</source>
                      </recordHist>
                      <availability status="restricted">
-                        <p>Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact <ref target="http://www.bodleian.ox.ac.uk/services/admissions/">Bodleian Admissions</ref>). </p>
+                        <p>
+                           In order to protect and preserve this artefact, access to it is restricted, and readers are asked to work from reproductions and published descriptions as far as possible. If you require access to the original, please submit your request through the Bodleian Archives and Manuscript Request service. When your request is received, you will be asked to provide further information outlining the subject of your research, the importance of this item to that research, and the resources you have already consulted. Your application will then be considered by our curatorial staff. Entry to read in the Library is permitted only on presentation of a valid reader's card (for admissions procedures contact Bodleian Admissions).
+                        </p>
                      </availability>
                   </adminInfo>
-               <surrogates><bibl type="digital-facsimile" subtype="partial"><ref target="https://digital.bodleian.ox.ac.uk/objects/485b19e8-a8c4-49c5-b738-1e33fd9d957d/"><title>Digital Bodleian</title></ref> <note>(single sample image)</note></bibl><bibl type="digital-facsimile" subtype="partial"><ref target="https://digital.bodleian.ox.ac.uk/objects/d25da16c-9366-494c-9024-24abe38e3f22/"><title>Digital Bodleian</title></ref> <note>(single sample image)</note></bibl></surrogates></additional>
+                  <!--Add a <surrogates> entry when the verified Digital Bodleian facsimile URL is available.-->
+               </additional>
+
+               <msPart xml:id="MS_Arm_g_2-part1">
+                  <msIdentifier>
+                     <altIdentifier type="part">
+                        <idno type="shelfmark">MS. Arm. g. 2 (ff. 1r–208v)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+
+                  <msContents>
+                     <summary>
+                        <p><title key="work_943">Žamagirkʿ (Ժամագիրք)</title>. Contains psalms, collects, prayers and hymns for the canonical hours, followed by a list of the eight musical tones. The principal colophon (ff. 208r–208v) records that <persName key="person_233">Yakub</persName> completed the <title key="work_943">Žamagirkʿ</title> for <persName key="person_234">Zakʿaria the clerk</persName> on 24 May 1637 (AE 1086). Later ownership notes appear on ff. 7v and 41r.</p>
+                     </summary>
+
+                     <msItem xml:id="MS_Arm_g_2-item1">
+                        <locus from="1r" to="207v">ff. 1r–207v</locus>
+                        <title xml:lang="en" key="work_943">Žamagirkʿ (Ժամագիրք)</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">f. 1r: Preliminary formularies of faith, confession and absolution. The opening leaf is repaired and heavily abraded. Credal material is legible on ff. 1v–3r. The confession begins on f. 3v with «Մեղայ ամենաս(ուր)բ Երրորդութե(ա)ն հօր …».</note>
+                        <note type="contents-detail">f. 8r: Canon of Nocturns (Գիշերային ժամ).</note>
+                        <note type="contents-detail">f. 42r: Canon of Matins (Առաւօտեան ժամ).</note>
+                        <note type="contents-detail">f. 90r: Canon of Prime (Արեւագալի ժամ, Hour of Sunrise).</note>
+                        <note type="contents-detail">f. 108r: Canon of Terce (Երրորդ ժամ).</note>
+                        <note type="contents-detail">f. 118r: Canon of Sext (Վեցերորդ ժամ).</note>
+                        <note type="contents-detail">ff. 126v–127r: Canon of None (Իններորդ ժամ). The rubric is on f. 126v and the text opens on f. 127r.</note>
+                        <note type="contents-detail">ff. 136r–146r: Untitled liturgy, identified by Baronian and Conybeare as Օրէնք սպաս արկանելոյ.</note>
+                        <note type="contents-detail">ff. 146r–151r: Blessing of the Table (Աւրհնութիւն մարմնաւոր սեղանոյ).</note>
+                        <note type="contents-detail">ff. 151v–152r: Canon of Vespers (Երեկոյեան ժամ). The rubric is on f. 151v and the text opens on f. 152r.</note>
+                        <note type="contents-detail">ff. 178v–179r: Canon of Compline (Խաղաղական ժամ). The rubric is on f. 178v and the text opens on f. 179r.</note>
+                        <note type="contents-detail">ff. 195v–207v: Canon of the Hour of Rest (Հանգստեան ժամ). The rubric is on f. 195v and the text opens on f. 196r.</note>
+                        <note type="contents-detail">f. 207v: Untitled list of the eight musical tones, following the close of the Hour of Rest.</note>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_g_2-item1-2">
+                        <locus from="208r" to="208v">ff. 208r–208v</locus>
+                        <title xml:lang="en">Principal colophon</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <colophon xml:lang="hy">Փառք ամենաս(ուր)բ երրորդութեան, հօր եւ որդոյ եւ հոգոյն սրբոյ այժմ եւ մի(շտ)։ Շնորհիւ տ(եառ)ն սկսայ եւ ողորմութ(եամ)բ նորին կատարեցի լաւ եւ ընտիր յօրինակէ <title key="work_943">զժամագիրքս</title>: Ընդ հովանեաւ ս(ուր)բ Սարգսի զօրավարին եւ որդոյ ն(ո)ր(ա) Մարտիրոսին, ի վայելումն <persName key="person_234">Զաքարիայ դպրին</persName>։ Ի մեծ թվականիս Հայոց ի ՌՁԶ-ն, ի մայիսի ի ԻԴ օրն դշ(աբթ)ի, ի հայրապետութ(եա)ն տ(եառ)ն <placeName key="place_10">Էջմիածնայ</placeName> տէր <persName key="person_237">Փիլիպպոսի</persName> կ(ա)թ(ու)ղ(ի)կ(ո)ս(ի) ամ(ենայն) Հայոց: Եւ թ(ա)գ(աւո)րութ(եա)նն տաճ[կացն] <placeName key="place_7002473">Կոստանդինու[պո]լսի</placeName> <persName key="person_238">սուլթան Մուրատ խոնքարի</persName>։ Եւ պատրիարգութ(եան)ն <persName key="person_239">Զաքարիայ վարդապետի</persName>: Արդ գրեցաւ սայ ձեռամբ անարժան եւ մեղսամած եւ փծուն գրչի <persName key="person_233">Յակուբ դպրի</persName>։ Արդ աղաչեմ զամ(ենեսե)անդ, զի որք հանդիպիք տեսութ(եա)ն գրոցս կարդալով, կամ օրինակելով, եւ կամ հարեւանցի տ[ես]անելով, յիշեցէք ի մ[ա]քրափայլ […]</colophon>
+                        <note type="contents-detail">The scribe <persName key="person_233">Yakub</persName> (<persName key="person_233">Յակուբ</persName>) records completing the <title key="work_943">Žamagirkʿ</title> from a choice exemplar for <persName key="person_234">Zakʿaria the clerk</persName>, under the protection of St Sargis. He dates the completion to 24 May AE 1086 (1637) and names <persName key="person_237">Catholicos Pʿilippos</persName> of <placeName key="place_10">Ēǰmiacin</placeName>, <persName key="person_238">Sultan Murad</persName> and <persName key="person_239">Patriarch Zakʿaria vardapet</persName>. The colophon opens with a Trinitarian doxology and closes with a request for remembrance.</note>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_g_2-item1-3">
+                        <locus from="41r">f. 41r</locus>
+                        <title xml:lang="en">Later ownership note of Iskandar</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <colophon xml:lang="hy">Զվերջին ստ(ա)ց(ո)ղ գրոյս <persName key="person_235">Իսկանդարն</persName> եւ յիշ(ատա)կ ծնօղացն Դաւուտին, Գօհարին, եւ եղբ(ա)րցն Ծատուրին, Սաք(ի)րին, Մաթէոս դպրին եւ քըւերորդոյն Ետիկարին։ Ով կ(ա)րդա, ող(որ)մի ասէ։ Թվին ՌՂԴ, ի կ(ա)թ(ողի)կ(ո)սութի(ւն) տ(է)ր Յ[…]</colophon>
+                        <note type="contents-detail">The note names <persName key="person_235">Iskandar</persName> as a later owner and commemorates his parents, Dawut and Gohar, his brothers and his nephew. It is dated AE 1094 (1645).</note>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_g_2-item1-4">
+                        <locus from="7v">f. 7v</locus>
+                        <title xml:lang="en">Later ownership note of Zatour</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">A faded cursive inscription recording the ownership of <persName key="person_236">Zatour</persName>, son of Mourouth and Belthel. Baronian and Conybeare describe the hand as New Julfa style.</note>
+                     </msItem>
+                  </msContents>
+
+                  <physDesc>
+                     <objectDesc form="codex">
+                        <supportDesc material="perg">
+                           <support>Thin vellum.</support>
+                           <extent>208 folios. <dimensions type="leaf" unit="in"><height>3.625</height><width>2.625</width></dimensions></extent>
+                           <collation>The opening leaf is repaired and heavily abraded, obscuring part of the opening formularies.</collation>
+                           <condition>The vellum is generally legible, with scattered staining, creases and losses at the edges. The repaired opening leaf is heavily abraded, obscuring part of the text on f. 1r. F. 118 is torn and folded at the lower inner corner, and its red rubric is faded. A tear extends inwards from the outer edge of f. 127r. Dark staining affects the lower margin of f. 207v, and abrasion obscures parts of the closing lines of the principal colophon on f. 208v.</condition>
+                        </supportDesc>
+                        <layoutDesc>
+                           <layout writtenLines="17 20">17–20 lines per page. Baronian and Conybeare (col. 17) give the leaf dimensions recorded above and a written area of <dimensions type="written" unit="in"><height>2.5</height><width>1.625</width></dimensions></layout>
+                        </layoutDesc>
+                     </objectDesc>
+                     <handDesc>
+                        <handNote script="bolorgir">Bolorgir.</handNote>
+                     </handDesc>
+                     <decoDesc>
+                        <decoNote>Red-and-blue headpieces mark the openings of Nocturns, Matins, Prime, Terce, Vespers, Compline and the Hour of Rest (ff. 8r, 42r, 90r, 108r, 152r, 179r and 196r). At Nocturns and Matins, interlace and foliate medallions frame lobed openings. The other headpieces take the form of horizontal bands with repeating foliate and interlace patterns, accompanied by enlarged ornamented initials and upright foliate ornaments in the outer margins.</decoNote>
+                        <decoNote>Coloured initials and marginal ornaments also mark the confession (f. 3v), None (f. 127r) and the Blessing of the Table (f. 146r). Smaller red capitals and rubrics articulate psalm verses, prayers and subdivisions throughout. A penwork divider precedes the list of eight tones on f. 207v. The principal colophon opens with a line in red on f. 208r.</decoNote>
+                     </decoDesc>
+                     <additions>
+                        <p>Later ownership notes appear on ff. 7v and 41r, and circular Bodleian stamps on ff. 90r and 200r.</p>
+                     </additions>
+                  </physDesc>
+
+                  <history>
+                     <origin>
+                        <p><persName key="person_233">Yakub</persName> completed the <title key="work_943">Žamagirkʿ</title> for <persName key="person_234">Zakʿaria the clerk</persName> on 24 May <origDate calendar="#Gregorian" when="1637">1637</origDate> (AE 1086), under the protection of St Sargis the General and his son Martiros (ff. 208r–208v).</p>
+                        <p>Greenwood associates the manuscript with the <orgName key="org_8">church of St Sargis and Martiros</orgName> in <origPlace><placeName key="place_7002473">Constantinople</placeName></origPlace> (<bibl>Greenwood, ‘An Unpublished Seventeenth-Century Armenian Psalter, a Constantinopolitan Scriptorium and Markos Patkerahan’, Revue des Études Arméniennes 29 (2003–2004), pp. 323–382, at p. 335, item (xiv)</bibl>).</p>
+                     </origin>
+                     <provenance><persName key="person_235">Iskandar</persName>, son of Dawut and Gohar, is recorded as owner in 1645 (AE 1094, f. 41r).</provenance>
+                     <provenance>The note on f. 7v records ownership by <persName key="person_236">Zatour</persName>, son of Mourouth and Belthel.</provenance>
+                  </history>
+               </msPart>
+
+               <msPart xml:id="MS_Arm_g_2-part2">
+                  <msIdentifier>
+                     <altIdentifier type="part">
+                        <idno type="shelfmark">MS. Arm. g. 2 (ff. 209r–231v)</idno>
+                     </altIdentifier>
+                  </msIdentifier>
+
+                  <msContents>
+                     <summary>
+                        <p>The paper supplement (ff. 209r–231v) contains <persName key="person_84" role="author">Gregory of Narek</persName>’s Prayer 94 (ՂԴ) from the <title key="work_601">Book of Lamentation</title> (ff. 209r–211v), followed by four canticles by <persName key="person_23" role="author">Nersēs Šnorhali</persName> (ff. 212r–231v) for Creation, the night of Great Friday, the Crucifixion and the departed.</p>
+                     </summary>
+
+                     <msItem xml:id="MS_Arm_g_2-item2">
+                        <locus from="209r" to="211v">ff. 209r–211v</locus>
+                        <title xml:lang="en" key="work_601">Gregory of Narek, Book of Lamentation (Մատեան ողբերգութեան), Prayer 94 (ՂԴ)</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">The heading begins «Վերստին յաւելուած …». An ornamented initial marks the opening «Ա(ստուա)ծ յաւիտենական, բարերար եւ ամենակալ …». The final doxology ends near the head of f. 211v, leaving the rest of the ruled page blank.</note>
+                     </msItem>
+
+                     <msItem xml:id="MS_Arm_g_2-item2-2">
+                        <locus from="212r" to="231v">ff. 212r–231v</locus>
+                        <title xml:lang="en">Four canticles of Nersēs Šnorhali</title>
+                        <textLang mainLang="hy">Armenian</textLang>
+                        <note type="contents-detail">ff. 212r–215r: «Արարչական բանին հրաման». Weekly Creation canticle, defective at the beginning. The surviving text starts within the Wednesday section and continues through Saturday.</note>
+                        <note type="contents-detail">ff. 215r–222r: «Այսօր անճառ լուսոյն ծագումն». Canticle for the night of Great Friday, copied in six consecutive groups of six strophes.</note>
+                        <note type="contents-detail">ff. 222r–225v: «Նորոգող տիեզերաց». Canticle for the Crucifixion, introduced by the faded red rubric «Երգ <persName key="person_23" role="author">Ներսիսի</persName>».</note>
+                        <note type="contents-detail">ff. 226r–231v: «Աստուած անեղ անժամանակ». Canticle for the departed. The text breaks off partway through stanza Ր. The final four stanzas are missing.</note>
+                     </msItem>
+                  </msContents>
+
+                  <physDesc>
+                     <objectDesc form="codex">
+                        <supportDesc material="chart">
+                           <support>Paper.</support>
+                           <extent>23 folios (ff. 209r–231v). <dimensions type="leaf" unit="in"><height>3.625</height><width>2.625</width></dimensions></extent>
+                           <foliation>The pencil foliation continues that of Unit A. The supplement begins immediately after the principal colophon. An unfoliated rear flyleaf follows f. 231v.</foliation>
+                           <collation>At the join between ff. 211v and 212r, the Narek prayer ends near the head of f. 211v, leaving the rest of the ruled page blank. The canticles begin in a different hand and layout on f. 212r. A broad, discoloured strip along the inner margin of f. 211v and exposed thread are visible in the gutter. Similar strips around f. 210 suggest reinforcement. The Creation canticle begins partway through stanza Հ of the Wednesday section (f. 212r). The canticle for the departed breaks off in stanza Ր on f. 231v, leaving the rest of that stanza and the final four stanzas missing.</collation>
+                           <condition>The paper is generally legible, with discolouration, staining and local edge losses. The inner margins of ff. 210–211 show staining and apparent reinforcement. Part of the upper outer corner of f. 211 is lost. Tide marks and small tears affect the lower edges around ff. 212–213, and the outer edge of f. 231 is chipped and torn. The coloured rubrics and opening lines are particularly faded on ff. 215r, 222r and 226r.</condition>
+                        </supportDesc>
+                        <layoutDesc>
+                           <layout columns="1" writtenLines="13">Single column throughout. The Narek prayer generally has 13 written lines per page. Horizontal ruling and vertical bounding lines are especially clear in the blank area below the ending.</layout>
+                           <layout columns="1" writtenLines="17 21">The canticles have 17–21 lines per page.</layout>
+                        </layoutDesc>
+                     </objectDesc>
+                     <handDesc>
+                        <handNote script="notrgir">The Narek prayer (ff. 209r–211v) is written in a fine notergir hand with closely joined letters and long horizontal strokes.</handNote>
+                        <handNote script="bolorgir">A different hand begins the canticles on f. 212r, in darker, more angular, right-sloping bolorgir. The bolorgir is compact on ff. 212r–218v and increases in size at f. 219r, within the Great Friday canticle.</handNote>
+                     </handDesc>
+                     <decoDesc>
+                        <decoNote>The Narek prayer opens on f. 209r with a large penwork initial Ա filled with scrollwork. A small flourish follows the final Amen on f. 211v.</decoNote>
+                        <decoNote>Red initials and traces of rubrication mark weekday divisions of the Creation canticle on ff. 212r, 213r and 214r. The Great Friday canticle opens on f. 215r with an ornamented Ա in red and green, a faded rubric and coloured opening lines. On f. 222r, the faded red rubric «Երգ <persName key="person_23" role="author">Ներսիսի</persName>» introduces the Crucifixion canticle, with an enlarged red Ն and opening lines in red and green. The canticle for the departed opens on f. 226r with an enlarged red Ա and a faded rubric. Red initials mark further stanza groups on ff. 227v (Ժ), 229r (Ճ) and 231r (Ռ).</decoNote>
+                     </decoDesc>
+                     <additions>
+                        <p>Circular Bodleian stamps appear at the foot of f. 210r, in the outer margin of f. 231v and on the verso of the unfoliated rear flyleaf.</p>
+                     </additions>
+                  </physDesc>
+
+                  <history>
+                     <origin>
+                        <p>Baronian and Conybeare date the hands of the paper supplement to the <origDate calendar="#Gregorian" notBefore="1701" notAfter="1800">eighteenth century</origDate> (col. 17). Its place of copying and earlier ownership are unknown.</p>
+                     </origin>
+                  </history>
+               </msPart>
             </msDesc>
          </sourceDesc>
       </fileDesc>
-      <encodingDesc>
-         <classDecl>
-            <taxonomy xml:id="LCSH">
-               <bibl>
-                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
-               </bibl>
-            </taxonomy>
-            <taxonomy xml:id="local_class">
-               <category xml:id="commentary">
-                  <catDesc>Commentary</catDesc>
-               </category>
-               <category xml:id="supercommentary">
-                  <catDesc>Supercommentary</catDesc>
-               </category>
-               <category xml:id="indices">
-                  <catDesc>Indices</catDesc>
-               </category>
-               <category xml:id="translation">
-                  <catDesc>Translation</catDesc>
-               </category>
-               <category xml:id="multipleWorks">
-                  <catDesc>multipleWorks</catDesc>
-               </category>
-               <category xml:id="abridgement">
-                  <catDesc>Abridgement</catDesc>
-               </category>
-               <category xml:id="supplement">
-                  <catDesc>Supplement</catDesc>
-               </category>
-               <category xml:id="papers">
-                  <catDesc>Papers</catDesc>
-               </category>
-               <category xml:id="documents">
-                  <catDesc>Documents</catDesc>
-               </category>
-               <category xml:id="extract">
-                  <catDesc>Extract</catDesc>
-               </category>
-               <category xml:id="gloss">
-                  <catDesc>Gloss</catDesc>
-               </category>
-               <category xml:id="selection">
-                  <catDesc>Selection</catDesc>
-               </category>
-               <category xml:id="diagrams">
-                  <catDesc>Diagrams</catDesc>
-               </category>
-               <category xml:id="notes">
-                  <catDesc>Notes</catDesc>
-               </category>
-               <category xml:id="letters">
-                  <catDesc>Letters</catDesc>
-               </category>
-               <category xml:id="versification">
-                  <catDesc>Versification</catDesc>
-               </category>
-            </taxonomy>
-         </classDecl>
-      </encodingDesc>
-      <profileDesc>
-         <textClass>
-            <keywords scheme="#LCSH">
-               <list>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/sh85016762#concept" key="subject_sh85016762">Breviaries</term>
-                  </item>
-                  <item>
-                     <term target="http://id.loc.gov/authorities/sh2002011417#concept" key="subject_sh2002011417">Liturgy</term>
-                  </item>
-               </list>
-            </keywords>
-         </textClass>
-      </profileDesc>
       <revisionDesc>
-         <change when="2017-07-26">
-            <persName>James Cummings</persName> Up-converted the markup using <ref target="https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl">https://github.com/bodleian/armenian-mss/tree/master/processing/convertArmenian2Bodley.xsl</ref>
-         </change>
-         <change when="2012-01-23">
-            <persName>Robin Meyer</persName>
-         </change>
+         <change when="2026-12-16"><persName>Lewis Read</persName> Record complete</change>
       </revisionDesc>
    </teiHeader>
-   <facsimile>
-      <graphic url="cat_pdf/p17.pdf"/>
-   </facsimile>
    <text>
       <body>
          <p><!--Body paragraph provided for validation and future transcription--></p>
